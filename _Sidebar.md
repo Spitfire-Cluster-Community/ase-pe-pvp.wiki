@@ -1,8 +1,8 @@
 ## Information
 - [Home](./)
 - [Modpack](Modpack)
-- [Help Menu](F1-%E2%80%90-Help-Menu)
-- [Shop Menu](F2-%E2%80%90-Shop-Menu)
+- [Help Menu](Help-Menu)
+- [Shop Menu](Shop-Menu)
 
 ## Guides
 - [Levelling Up](Levelling-Up)
