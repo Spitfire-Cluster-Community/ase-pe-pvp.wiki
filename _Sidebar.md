@@ -14,5 +14,6 @@
 - [Resource Crops](Resource-Crops)
 - [Upgrading Items](Upgrading-Items)
 - [Weapons and Parts](Weapons-and-Parts)
+- [Boss Farming](Boss-Farming)
 - [Evolving Darkstar Creatures](Evolving-Darkstar-Creatures)
 - [Breeding Creatures](Breeding-Creatures)
