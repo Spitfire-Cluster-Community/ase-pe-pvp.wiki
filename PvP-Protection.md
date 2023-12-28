@@ -22,7 +22,7 @@
 - Protection for the first 24 hours or level 40.
 - Protection can also be provided if you are wiped by creating a ticket in discord with a screenshot of the tribe log.
 
-> todo what does protection give? is it still removed at level 40?
+> Todo: Clarify what does protection this provides and if it is still removed at level 40.
 
 ## PvP Cooldown
 
