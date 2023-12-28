@@ -20,11 +20,11 @@ use tames in starter kit to get basic materials.
 
 > Todo: update this to explain why these tames are useful - harvest all kinda materials, smelting, pestle, etc.
 
-## Starter Base
+## Starter Gear
 
-Build a small stone base to get started.
+The following provides a guide to some essential and useful items.
 
-Useful starting structures:
+### Structures
 
 - **S+ Simple Bed**
   - \[craft in: Personal Inventory\]
@@ -38,10 +38,6 @@ Useful starting structures:
 - **Awesome Teleporter** and **Awesome Teleporter Remote**
   - \[craft in: Personal Inventory\]
   - Allows you to teleport around the map and corpse recovery.
-
-## Starter Gear
-
-The following provides a guide to some essential and useful items.
 
 ### Tools
 
