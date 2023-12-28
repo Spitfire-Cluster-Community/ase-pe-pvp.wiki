@@ -1,4 +1,4 @@
-This will show the server help and information pages.
+Press F1 to show the server help and information pages.
 
 ## How to
 
