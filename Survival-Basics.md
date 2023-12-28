@@ -26,15 +26,18 @@ Build a small stone base to get started.
 
 Useful starting structures:
 
-- **Eternal Corpse Recovery** (limit=1)
-  - \[craft in: Personal Inventory\]
-  - Allows retrieval of items from your corpse.
 - **S+ Simple Bed**
   - \[craft in: Personal Inventory\]
   - Provides a respawn point, have enough for respawn cooldown.
+- **Eternal Corpse Recovery** (limit=1)
+  - \[craft in: Personal Inventory\]
+  - Allows retrieval of items from your corpse.
 - **Eternal Workbench**
   - \[craft in: Personal Inventory\]
   - Used to craft Eternal items.
+- **Awesome Teleporter** and **Awesome Teleporter Remote**
+  - \[craft in: Personal Inventory\]
+  - Allows you to teleport around the map and corpse recovery.
 
 ## Starter Gear
 
