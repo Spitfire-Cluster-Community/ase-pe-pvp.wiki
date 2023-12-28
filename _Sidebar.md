@@ -1,3 +1,5 @@
+## [Home](/)
+
 ## Server Information
 - [Modpack Information](Modpack-Information)
 - [F1 ‐ Help Menu](F1-%E2%80%90-Help-Menu)
