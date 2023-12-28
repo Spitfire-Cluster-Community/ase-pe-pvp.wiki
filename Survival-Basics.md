@@ -24,7 +24,7 @@ use tames in starter kit to get basic materials.
 
 The following provides a guide to some essential and useful items.
 
-### Structures
+### Recovery Structures
 
 - **S+ Simple Bed**
   - \[craft in: Personal Inventory\]
@@ -35,6 +35,9 @@ The following provides a guide to some essential and useful items.
 - **Awesome Teleporter** and **Awesome Teleporter Remote**
   - \[craft in: Personal Inventory\]
   - Allows you to teleport around the map and corpse recovery.
+
+### Early Crafting
+
 - **Eternal Workbench**
   - \[craft in: Personal Inventory\]
   - Used to craft Eternal items.
@@ -42,6 +45,18 @@ The following provides a guide to some essential and useful items.
   - \[craft in: Personal Inventory\]
   - Craft weapons, turrets, ammo, etc.
   - Also see [youtube Spitfire Armory Showcase](https://www.youtube.com/watch?v=Naniu1xnSMQ)
+- **AA Workbench**
+    - \[craft in: Personal Inventory\]
+    - Crafts other AA buildings.
+- **AA Auto Grill**
+    - \[craft in: AA Workbench\]
+    - Cooks meat in bulk.
+- **AA Spoiling Bin**
+    - \[craft in: AA Workbench\]
+    - Spoils meat in bulk.
+- **AA Cauldron**
+    - \[craft in: AA Workbench\]
+    - Cooks recipies quickly (eg Mindwipe).
 
 ### Tools
 
