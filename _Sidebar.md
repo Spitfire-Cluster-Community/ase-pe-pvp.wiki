@@ -7,7 +7,7 @@
 - [PvP Protection](PvP-Protection)
 
 ## Getting Started
-- [Levelling Up](Leveling-Up)
+- [Levelling Up](Levelling-Up)
 - [Survival Basics](Survival-Basics)
 
 ## Guides
