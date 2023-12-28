@@ -32,12 +32,16 @@ The following provides a guide to some essential and useful items.
 - **Eternal Corpse Recovery** (limit=1)
   - \[craft in: Personal Inventory\]
   - Allows retrieval of items from your corpse.
-- **Eternal Workbench**
-  - \[craft in: Personal Inventory\]
-  - Used to craft Eternal items.
 - **Awesome Teleporter** and **Awesome Teleporter Remote**
   - \[craft in: Personal Inventory\]
   - Allows you to teleport around the map and corpse recovery.
+- **Eternal Workbench**
+  - \[craft in: Personal Inventory\]
+  - Used to craft Eternal items.
+- **Spitfire Armory**
+  - \[craft in: Personal Inventory\]
+  - Craft weapons, turrets, ammo, etc.
+  - Also see [youtube Spitfire Armory Showcase](https://www.youtube.com/watch?v=Naniu1xnSMQ)
 
 ### Tools
 
