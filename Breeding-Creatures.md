@@ -1,0 +1,22 @@
+> UNDER CONSTRUCTION
+
+- **Eternal Kibble Bench**
+  - \[craft in: Personal Inventory\]
+  - Crafts kibble needed for Dino Upgrade Table.
+- **Dino Upgrade Table**
+  - \[buy from: Shop\]
+  - Crafts items to transfer stats from Food to Melee, Health, Stamina, Speed.
+
+cross breed and merge all the stats into one creature. 
+
+> Note: Don't go too high or it resets all stats!
+
+useful potions:
+- Breeding Reset / Mating / Gestation - insta breed
+- Max XP Potion - insta level.
+- Eternal Resurrection Stone - creature death recovery
+
+## How to get perfect imprint
+
+- S+ Nanny - normal grow time
+- Eternal Dino Steroids - instant grow time
