@@ -2,7 +2,7 @@
 
 You just spent all that time making your base, better get some defences up!
 
-todo...
+> Tip: S+ Autocrafters can make ammo quickly.
 
 Also see 
 - [youtube - All about turrets Spitfire Cluster 1000x](https://www.youtube.com/watch?v=Xg38wURfe2I)
