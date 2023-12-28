@@ -2,8 +2,14 @@
 - Level 4-16 - craft thatch foundations
 - Level 16-500 - craft rafts
 
-> Note: do not put more than 254 points into a stat or it will reset.  
-> Max meelee is 12850%.
-> Max speed is 1243%
+Do not put more than 254 points into a stat or it will reset.  
 
-Also see: [youtube - How to Power Level | Spitfire Cluster](https://www.youtube.com/watch?v=6d3El8jvUw8)
+Maximum values:
+- Meelee 12850%.
+- Speed 1243%
+
+> Tip: At level 500 you unlock tek automatically. Other engrams can be unlocked by making an engram pod from automated ark, then using learn all engrams from it's radial menu.
+
+## Links
+
+- [youtube - How to Power Level | Spitfire Cluster](https://www.youtube.com/watch?v=6d3El8jvUw8)
