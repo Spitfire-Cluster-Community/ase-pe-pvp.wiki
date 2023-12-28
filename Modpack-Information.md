@@ -11,7 +11,7 @@ The following popular mods are used on the server:
 - [Ark Eternal](https://steamcommunity.com/sharedfiles/filedetails/?id=893735676) | [Ark Eternal Wiki](https://ark.wiki.gg/wiki/Mod:Ark_Eternal)
 - [Dino Storage v2](https://steamcommunity.com/sharedfiles/filedetails/?id=1609138312) | [Dino Storage Wiki](https://ark.fandom.com/wiki/Mod:Dino_Storage)
 - [Structures Plus (S+)](https://steamcommunity.com/sharedfiles/filedetails/?id=731604991) | [Structures Plus Wiki](https://ark.fandom.com/wiki/Mod:Structures_Plus)
-- [Automated Ark](https://steamcommunity.com/sharedfiles/filedetails/?id=812655342) (check this - not in modpack, but seems to be ingame) | [Automated Ark Wiki](https://steamcommunity.com/workshop/filedetails/discussion/812655342/)
+- [Automated Ark](https://steamcommunity.com/sharedfiles/filedetails/?id=812655342) (todo - check this - not in modpack, but seems to be ingame) | [Automated Ark Wiki](https://steamcommunity.com/workshop/filedetails/discussion/812655342/)
 - [ARKomatic](https://steamcommunity.com/sharedfiles/filedetails/?id=1231538641)
 - [Awesome SpyGlass!](https://steamcommunity.com/sharedfiles/filedetails/?id=1404697612)
 - [Awesome Teleporters!](https://steamcommunity.com/sharedfiles/filedetails/?id=889745138)
