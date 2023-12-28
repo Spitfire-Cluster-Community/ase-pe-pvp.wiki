@@ -1,0 +1,12 @@
+> UNDER CONSTRUCTION
+
+You just spent all that time making your base, better get some defences up!
+
+todo...
+
+Also see 
+- [youtube - All about turrets Spitfire Cluster 1000x](https://www.youtube.com/watch?v=Xg38wURfe2I)
+- [youtube - Season 35 Primal Eternal Ice Cave Tour | Spitfire Cluster](https://www.youtube.com/watch?v=62KzscWwIMA)
+- [youtube - Primal Eternal 1000x Season 34 Alpha Base](https://www.youtube.com/watch?v=mr7DMzcr_0A)
+- [youtube - Raiding on Spitfire cluster Primal Eternal 1000x!](https://www.youtube.com/watch?v=3A4hgHwYrp0)
+- [youtube - Season 45 Event Base Tour | Primal Eternal Spitfire 1000x](https://www.youtube.com/watch?v=247RtYzLoIU)
