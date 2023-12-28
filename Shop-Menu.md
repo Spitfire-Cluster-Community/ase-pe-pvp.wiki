@@ -1,4 +1,4 @@
-This will show the shop and kit pages. You can also type `/shop` or `/kit` into the chat to open this page. Type `/points` to see how many points you have.
+Press F2 to show the shop and kit pages. You can also type `/shop` or `/kit` into the chat to open this page. Type `/points` to see how many points you have.
 
 Don't forget to `/vote` and `/claim` your free daily points!
 
