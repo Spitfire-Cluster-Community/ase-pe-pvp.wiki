@@ -26,3 +26,9 @@ useful potions:
 
 - S+ Nanny - normal grow time
 - Eternal Dino Steroids - instant grow time
+
+## Cloning Creatures
+
+Creatures can be cloned using the S+ Cloning Chamber.  
+
+> Note: Most creatures will clone in seconds, however Demonic and Celestial creatures will take the standard amount of time.
