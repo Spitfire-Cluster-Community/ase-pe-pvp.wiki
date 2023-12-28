@@ -2,7 +2,7 @@
 > UNDER CONSTRUCTION
 
 
-This section will explain how to evolve your dino to a Darkstar.
+This section will explain how to evolve a Darkstar Creature.
 
 - Evolve an Evo Compy and EvoFly Archae to Darkstar
 
