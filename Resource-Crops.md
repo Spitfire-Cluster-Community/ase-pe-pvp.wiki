@@ -2,13 +2,11 @@ At Sppitfire Cluster resources can be grown, and even duplicated!
 
 ## Seeds
 
-Grow resource seeds into resources.  Upgrade your Crop Plots to create new resource seeds.
+Use seeds and crop plots to upgrade to a Tek Crop Plot Tier 2.  This can be used to bulk-duplicate most resources.
 
-> todo write this to explain what to do better
+You can make the seeds in the seed bench, or kill the bosses from the seed bench to get a bunch at random (If the bosses don't show, pickup and replace the bench).
 
-Custom Plant Species X Tier 1 to 4 which allow customizing damage, rate of fire, resistance and health!
-
-> todo move this to the page on defence, turrets, etc
+> Tip: Use the Seed Bench inside an S+ Auto Crafter to quickly make the required Crop Plots for a Tek Crop Plot Tier 2.
 
 ## Structures
 
@@ -20,9 +18,8 @@ Custom Plant Species X Tier 1 to 4 which allow customizing damage, rate of fire,
     - Tier 1-4: uses fertalizer and water grows seeds into resources
 - **Tek Crop Plot** (2 tiers)
     - \[craft in: Spitfire Crop Bench\]
-    - Tier 1: powerless, fertless and waterless crop growth with faster crop growth
-    - Tier 2: duplicates most items (some items are blacklisted)
-    - Available for 1500 points at `/shop`
+    - Tier 1: powerless, fertless and waterless crop growth with faster crop growth - available at `/shop`
+    - Tier 2: duplicates most items (some items are blacklisted) - available at `/shop`
 
 ## Links
 
