@@ -1,5 +1,11 @@
 > UNDER CONSTRUCTION
 
+- **Soul Traps** and **Soul Gun**
+  - \[craft in: Personal Inventory\]
+  - Trap tames to store in inventories.
+- **Soul Terminal**
+  - \[craft in: Personal Inventory\]
+  - Auto collects new-born creatures.
 - **Eternal Kibble Bench**
   - \[craft in: Personal Inventory\]
   - Crafts kibble needed for Dino Upgrade Table.
