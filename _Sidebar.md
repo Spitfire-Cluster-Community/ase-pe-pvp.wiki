@@ -17,4 +17,5 @@
 - [Boss Farming](Boss-Farming)
 - [Evolving Darkstar Creatures](Evolving-Darkstar-Creatures)
 - [Breeding Creatures](Breeding-Creatures)
+- [Raiding](Raiding)
 - [Automated Ark](Automated-Ark)
