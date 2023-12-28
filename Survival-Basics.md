@@ -1,0 +1,77 @@
+Starting out can be very overwhelming with the multitude of tools, weapons and armour that are available. Here are some essential items to get you started.
+
+## Starter Kit
+
+Use the F2 Shop Menu to claim a Starter Kit. You will receive a few tools and tames to help you with harvesting and processing some basic resources.
+
+### Starter Kit Tools
+
+- Pick
+- Hatchet
+
+> Todo: update this, not actually sure what you get...
+
+### Starter Kit Tames
+
+- Eternal Anky
+- Eternal Doed
+
+use tames in starter kit to get basic materials.
+
+> Todo: update this to explain why these tames are useful - harvest all kinda materials, smelting, pestle, etc.
+
+## Starter Base
+
+Build a small stone base to get started.
+
+Useful starting structures:
+
+- **Eternal Corpse Recovery** (limit=1)
+  - \[craft in: Personal Inventory\]
+  - Allows retrieval of items from your corpse.
+- **S+ Simple Bed**
+  - \[craft in: Personal Inventory\]
+  - Provides a respawn point, have enough for respawn cooldown.
+- **Eternal Workbench**
+  - \[craft in: Personal Inventory\]
+  - Used to craft Eternal items.
+
+## Starter Gear
+
+The following provides a guide to some essential and useful items.
+
+### Tools
+
+- **Awesome Spyglass**
+  - \[craft in: Personal Inventory\]
+  - Allows you to easily see dinos stats as well as outlining dinos players and turrets.
+- **S+ Multitool**
+  - \[craft in: Personal Inventory\]
+  - Transfer items and auto drop junk.
+- **Eternal Multitool** (or lesser Eternal Tools eg: Pick, Hatchet, Sickle)
+  - \[craft in: Eternal Workbench\]
+  - Unbreakable tool with additional harvest capability.
+
+### Weapons
+
+- **Eternal Electric Spear**
+  - \[craft in: Personal Inventory\]
+  - Starter weapon which stuns enemies.
+- **Eternal Tranq Spear**
+  - \[craft in: Personal Inventory\]
+  - Starter weapon which adds torpor to enemies.
+- **Eternal Electric Pike**
+  - \[craft in: Spitfire Armory\]
+  - Upgradable weapon which stuns enemies.
+- **Eternal Tranq Pike**
+  - \[craft in: Spitfire Armory\]
+  - Upgradable weapon which adds torpor to enemies.
+
+### Armour
+
+- **Eternal Ghillie** (armor: 600-8464)
+  - \[craft in: Eternal Workbench\]
+  - Unbreakable armour.
+- **Eternal Glider**
+  - \[craft in: Eternal Workbench\]
+  - Fly around the map.
