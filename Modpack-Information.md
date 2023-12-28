@@ -42,66 +42,27 @@ And some others used to assist gameplay on Spitfire Cluster's servers:
 - [WShopUI](https://steamcommunity.com/sharedfiles/filedetails/?id=2183584447)
 - [WLootBox](https://steamcommunity.com/sharedfiles/filedetails/?id=2397436604)
 
+## Mod Settings
 
-
-ARK Eternal
+### ARK Eternal
 
 -Enabled dino damage to boss summoners
-
 -WorkBenchcrafting speed: 2x
-
 -Summoner crafting speed: 2x
-
 -Forge Crafting speed: 100x
-
 -Converter speed: 1000x
-
 -Only one corpse recovery per player
 
-
-Primal Fear
+### Primal Fear
 
 -Enabled Celestial breeding
-
 -Enabled Demonic breeding
-
 -Enabled Chaos breeding
-
 -Enabled Spirit breeding
-
 -Disabled Nuka Dodos
-
 -Disabled Rocket Kairuku
-
 -No Rider Protection
 
+### Upgrade My Dino
 
-Upgrade My Dino
-
-Limited to Stat Swap and only availabe late game in F2 Shop
-
-
-Offline Raid Protection:
-
--Kicks in after 1 hour, or 2 hours if in recent PvP combat
-
--Boosted Turret Damage when ORP is active
-
--Boosted Structure Health when ORP is active
-
--Maximum of 5 days of ORP protection
-
-
-New Player Protection: Protection for the first 24 hours or level 40
-
-
-PvP Cooldown:
-
--After entering combat or structure is destroyed 4 Minute cooldown begins
-
--Unable to use Suicide command or use the shop
-
-
-Suicide Command:
-
--Can suicide when not in combat, handcuffed or knocked out
+Limited to Stat Swap and only available late game in F2 Shop
