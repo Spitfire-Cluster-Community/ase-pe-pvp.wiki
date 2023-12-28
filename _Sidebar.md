@@ -10,6 +10,7 @@
 - [Survival Basics](Survival-Basics)
 - [Weapons and Parts](Weapons-and-Parts)
 - [Upgrading Items](Upgrading-Items)
+- [Turrets](Turrets)
 - [Consumables](Consumables)
 - [Resource Crops](Resource-Crops)
 - [Taming Creatures](Taming-Creatures)
