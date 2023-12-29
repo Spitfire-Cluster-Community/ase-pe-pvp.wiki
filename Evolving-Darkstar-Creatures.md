@@ -1,12 +1,12 @@
-
+> [!WARNING]
 > UNDER CONSTRUCTION
-
 
 This section will explain how to evolve a Darkstar Creature.
 
 - Evolve an Evo Compy and EvoFly Archae to Darkstar
 
-> Tip: Darkstar Manticore takes Alpha Wyvren Saddle
+> [!NOTE]
+> Darkstar Manticore takes Alpha Wyvren Saddle. This is a global saddle that should work on most creatures.
 
 
 - **Eternal Boss Summoner**
