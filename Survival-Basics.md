@@ -2,23 +2,24 @@ Starting out can be very overwhelming with the multitude of tools, weapons and a
 
 ## Starter Kit
 
-Use the F2 Shop Menu to claim a Starter Kit. You will receive a few tools and tames to help you with harvesting and processing some basic resources.
+Use the [Shop Menu](Shop-Menu) to claim one of your free Starter Kits. You will receive a few tools and tames to help you with harvesting and processing basic resources.
 
 ### Starter Kit Tools
 
-- Pick
-- Hatchet
+- **Spitfire Pick**
+  - like a normal pick or like eternal pick?
+- **Spitfire Hatchet**
 
 > Todo: update this, not actually sure what you get...
 
 ### Starter Kit Tames
 
-- Eternal Anky
-- Eternal Doed
-
-use tames in starter kit to get basic materials.
-
-> Todo: update this to explain why these tames are useful - harvest all kinda materials, smelting, pestle, etc.
+- **Eternal Anky**
+  - Saddle acts like a Forge.
+- **Eternal Doed**
+  - Saddle acts like a Mortar and Pestle
+- **Eternal Stego**
+  - Harvests additional resource types when gathering resources.
 
 ## Starter Gear
 
@@ -56,7 +57,7 @@ The following provides a guide to some essential and useful items.
     - Spoils meat in bulk.
 - **AA Cauldron**
     - \[craft in: AA Workbench\]
-    - Cooks recipies quickly (eg Mindwipe).
+    - Cooks recipes quickly (eg Mindwipe).
 
 ### Tools
 
