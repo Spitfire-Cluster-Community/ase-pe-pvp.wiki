@@ -1,4 +1,17 @@
-> UNDER CONSTRUCTION 
+Spitfire Cluster offers a fantastic range of protection options for new and offline players. They are not intended to make your base unraidable, but they will offer protection to help you start with some safety.
+
+## New Player Protection
+
+- Protection for the first 24 hours or level 40.
+- Protection can also be provided if you are wiped. Create a ticket in discord with a screenshot of the tribe log to request protection after a wipe.
+
+> Todo: Clarify what does protection this provides and if it is still removed at level 40.
+
+
+## PvP Cooldown
+
+- A 4 minute cooldown will begin after entering combat or structure is destroyed.
+- You can only use the `/suicide` command when not in pvp cooldown, handcuffed or knocked out.
 
 ## Protection Structures
 
@@ -20,18 +33,3 @@
 - Maximum of 5 days of ORP protection
 
 > Todo: Clarify if this ORP is the same as the one provided by the MAGA ORP structure, or if this is a global protection.
-
-## New Player Protection
-
-- Protection for the first 24 hours or level 40.
-- Protection can also be provided if you are wiped by creating a ticket in discord with a screenshot of the tribe log.
-
-> Todo: Clarify what does protection this provides and if it is still removed at level 40.
-
-## PvP Cooldown
-
-A 4 minute cooldown will begin after entering combat or structure is destroyed.
-
-## Suicide Command
-
-- You can only use the `/suicide` command when not in pvp cooldown, handcuffed or knocked out.
