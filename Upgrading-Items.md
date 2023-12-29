@@ -8,9 +8,11 @@ Using structures from the Upgrade Station mod you can max out the stats of tools
 4.  Craft an item from the improved blueprint, note that the stats increased again.
 5.  Repeat steps 3-4 until the stats max out. You may want to keep a capped blueprint so you can skip this process next time you want to make the item.
 
-> Tip: The upgrade doesn't work if the item has base stats, so use the **Augment Station** to upgrade the stats of an item (preferred), or the **Upgrade Station** to upgrade the tier and stats of an item
+> [!TIP]
+> The upgrade doesn't work if the item has base stats, so use the **Augment Station** to upgrade the stats of an item (preferred), or the **Upgrade Station** to upgrade the tier and stats of an item
 
-> Tip: Upgrading the tier will increase the costs to craft an repair the item and has no other benefit.  If possible keep the item at primitive tier by only using the **Augment Station**.
+> [!IMPORTANT]
+> Upgrading the tier will increase the costs to craft an repair the item and has no other benefit.  If possible keep the item at primitive tier by only using the **Augment Station**.
 
 ## How to blueprint unlimited crafts
 
@@ -20,4 +22,5 @@ Using structures from the Upgrade Station mod you can max out the stats of tools
 4.  Use the **Blueprint Station** to convert the ONE item to a blueprint.
 5.  Repeat steps 2-4 until you have the desired amount of items.
 
-> Tip: It's recommend to keep a dedicated Upgrade Station for items and parts with limited crafts so they don't get mixed up. Only keep blueprints here that have the maximum crafts remaining.
+> [!TIP]
+> It's recommend to keep a dedicated Upgrade Station for items and parts with limited crafts so they don't get mixed up. Only keep blueprints here that have the maximum crafts remaining.
