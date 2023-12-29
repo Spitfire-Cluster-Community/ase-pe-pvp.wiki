@@ -4,13 +4,14 @@ Embark on your adventure by leveling up your character stats:
 - Level 4-16 - craft thatch foundations
 - Level 16-500 - craft rafts
 
-Do not put more than 254 points into a stat or it will reset.  
+> [!NOTE]
+> At level 500 you unlock tek automatically. Other engrams can be unlocked by making an engram pod from automated ark, then using learn all engrams from it's radial menu.
 
-Maximum values:
-- Meelee 12850%.
-- Speed 1243%
+> [!WARNING]
+> Do not put more than 254 points into a stat or it will reset. The maximum values are:
+> - Meelee 12850%.
+> - Speed 1243%
 
-> Tip: At level 500 you unlock tek automatically. Other engrams can be unlocked by making an engram pod from automated ark, then using learn all engrams from it's radial menu.
 
 ## Links
 
