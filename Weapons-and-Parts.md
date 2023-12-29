@@ -21,4 +21,4 @@ Weapons parts and attachments can be found in beaver dams or supply drops.
 
 > Tip: Use the **Blueprint Station** to create a blueprint of your upgraded weapon incase you lose it.
 
-> Tip: You will need multiple parts for an upgrade, it's recommended to put them directly into the Blueprint Station and convert them to a blueprint for later use. Also see [how to blueprint unlimited crafts](Upgrading-Items#how-to-blueprint-unlimited-crafts).
+> Tip: You will need multiple parts for an upgrade, it's recommended to put them directly into the **Blueprint Station** and convert them to a blueprint for later use. Also see [how to blueprint unlimited crafts](Upgrading-Items#how-to-blueprint-unlimited-crafts).
