@@ -1,3 +1,4 @@
+> [!WARNING]
 > UNDER CONSTRUCTION
 
 
@@ -61,9 +62,9 @@ Also see [fandom - Mod:Primal Fear/Armor](https://ark.fandom.com/wiki/Mod:Primal
 - **Club Torch of Destruction**
   - \[drops from: Pikkon's Revenge\]
 
-> Tip: Use **Upgrade Station** to salvage armour into **Broken Pieces**. Use **Tek Crop Plot** to duplicate the pieces.
-
-> Tip: Use **Tek Crop Plot** to duplicate the club and then use **Upgrade Station** to salvage it into **Unknown Substance**.
+> [!TIP]
+> Use **Upgrade Station** to salvage armour into **Broken Pieces**. Use **Tek Crop Plot** to duplicate the pieces.
+> Use **Tek Crop Plot** to duplicate the club and then use **Upgrade Station** to salvage it into **Unknown Substance**.
 
 ## Links
 
