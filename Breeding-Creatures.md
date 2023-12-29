@@ -1,3 +1,4 @@
+> [!WARNING]
 > UNDER CONSTRUCTION
 
 - **Soul Traps** and **Soul Gun**
@@ -15,7 +16,8 @@
 
 cross breed and merge all the stats into one creature. 
 
-> Note: Don't go too high or it resets all stats!
+> [!CAUTION]
+> Don't go too high or it resets all stats!
 
 useful potions:
 - Breeding Reset / Mating / Gestation - insta breed
@@ -31,4 +33,5 @@ useful potions:
 
 Creatures can be cloned using the S+ Cloning Chamber.  
 
-> Note: Most creatures will clone in seconds, however Demonic and Celestial creatures will take the standard amount of time.
+> [!NOTE]
+> Most creatures will clone in seconds, however Demonic and Celestial creatures will take the standard amount of time.
