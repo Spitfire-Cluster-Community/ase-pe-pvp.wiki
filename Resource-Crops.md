@@ -6,7 +6,8 @@ Use seeds and crop plots to upgrade to a Tek Crop Plot Tier 2.  This can be used
 
 You can make the seeds in the seed bench, or kill the bosses from the seed bench to get a bunch at random (If the bosses don't show, pickup and replace the bench).
 
-> Tip: Use the Seed Bench inside an S+ Auto Crafter to quickly make the required Crop Plots for a Tek Crop Plot Tier 2.
+> [!TIP]
+> Use the Seed Bench inside an S+ Auto Crafter to quickly make the required Crop Plots for a Tek Crop Plot Tier 2.
 
 ## Structures
 
