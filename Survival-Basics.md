@@ -1,3 +1,7 @@
+> [!WARNING]
+> UNDER CONSTRUCTION
+> - [ ] update details of all items and creatures in starter kit
+
 Starting out can be very overwhelming with the multitude of tools, weapons and armour that are available. Here are some essential items to get you started.
 
 ## Starter Kit
@@ -9,8 +13,6 @@ Use the [Shop Menu](Shop-Menu) to claim one of your free Starter Kits. You will 
 - **Spitfire Pick**
   - like a normal pick or like eternal pick?
 - **Spitfire Hatchet**
-
-> Todo: update this, not actually sure what you get...
 
 ### Starter Kit Tames
 
