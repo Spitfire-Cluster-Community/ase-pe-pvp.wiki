@@ -36,6 +36,10 @@ Also see [fandom mod:Ark Eternal/Loot Item Sets](https://ark.fandom.com/wiki/Mod
 
 ## Primal Bosses
 
+The Primal Bosses will drop items required to make special Spitfire items such as the Tier4 Turret.
+
+You will have to defeat the early bosses to obtain tokens needed to summon later bosses.
+
 Also see [fandom - Mod:Primal Fear/Armor](https://ark.fandom.com/wiki/Mod:Primal_Fear/Armor).
 
 ### Structures
@@ -57,10 +61,9 @@ Also see [fandom - Mod:Primal Fear/Armor](https://ark.fandom.com/wiki/Mod:Primal
 - **Club Torch of Destruction**
   - \[drops from: Pikkon's Revenge\]
 
-> Tip: Use upgrade station to salvage armour into broken pieces. Use Tek Crop Plot to duplicate the pieces.
+> Tip: Use **Upgrade Station** to salvage armour into **Broken Pieces**. Use **Tek Crop Plot** to duplicate the pieces.
 
-> Tip: Use Tek Crop Plot to duplicate club and then use the upgrade station to salvage it into Unknown Substance.
-
+> Tip: Use **Tek Crop Plot** to duplicate the club and then use **Upgrade Station** to salvage it into **Unknown Substance**.
 
 ## Links
 
