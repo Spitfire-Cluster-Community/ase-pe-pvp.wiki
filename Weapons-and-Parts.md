@@ -18,7 +18,8 @@ Weapons parts and attachments can be found in beaver dams or supply drops.
 2. Ensure the weapon is selected then click Upgrade Weapon
 3. The weapon will either be upgraded or it will tell you the missing parts. Repeat step 2 until the weapon is full upgraded.
 
+> [!TIP]
+> Use the **Blueprint Station** to create a blueprint of your upgraded weapon incase you lose it.
 
-> Tip: Use the **Blueprint Station** to create a blueprint of your upgraded weapon incase you lose it.
-
-> Tip: You will need multiple parts for an upgrade, it's recommended to put them directly into the **Blueprint Station** and convert them to a blueprint for later use. Also see [how to blueprint unlimited crafts](Upgrading-Items#how-to-blueprint-unlimited-crafts).
+> [!TIP]
+> You will need multiple parts for an upgrade, it's recommended to put them directly into the **Blueprint Station** and convert them to a blueprint for later use. Also see [how to blueprint unlimited crafts](Upgrading-Items#how-to-blueprint-unlimited-crafts).
