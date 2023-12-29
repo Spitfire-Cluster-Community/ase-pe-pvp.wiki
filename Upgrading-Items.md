@@ -8,7 +8,7 @@ Using structures from the Upgrade Station mod you can max out the stats of tools
 4.  Craft an item from the improved blueprint, note that the stats increased again.
 5.  Repeat steps 3-4 until the stats max out. You may want to keep a capped blueprint so you can skip this process next time you want to make the item.
 
-> [!TIP]
+> [!NOTE]
 > The upgrade doesn't work if the item has base stats, so use the **Augment Station** to upgrade the stats of an item (preferred), or the **Upgrade Station** to upgrade the tier and stats of an item
 
 > [!IMPORTANT]
