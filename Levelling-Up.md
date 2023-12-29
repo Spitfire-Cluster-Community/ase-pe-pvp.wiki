@@ -1,3 +1,5 @@
+Embark on your adventure by leveling up your character stats: 
+
 - Level 1-4 - collect some resources
 - Level 4-16 - craft thatch foundations
 - Level 16-500 - craft rafts
