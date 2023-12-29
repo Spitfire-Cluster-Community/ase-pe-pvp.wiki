@@ -1,10 +1,12 @@
+> [!WARNING]
 > UNDER CONSTRUCTION
 
 You just spent all that time making your base, better get some defences up!
 
 Start with Laser and Tier2, try to get the resources to get Tier4 turrets, these will require [Primal Boss Farming](https://github.com/Spitfire-Cluster-Community/ase-pe-pvp/wiki/Boss-Farming#primal-bosses).
 
-> Tip: S+ Autocrafters can make ammo quickly.
+> [!TIP]
+> S+ Autocrafters can make ammo quickly.
 
 Also see 
 - [youtube - All about turrets Spitfire Cluster 1000x](https://www.youtube.com/watch?v=Xg38wURfe2I)
