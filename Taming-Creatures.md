@@ -1,3 +1,4 @@
+> [!WARNING]
 > UNDER CONSTRUCTION
 
 ## Useful weapons
