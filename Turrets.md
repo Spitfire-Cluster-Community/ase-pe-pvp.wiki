@@ -2,7 +2,7 @@
 
 You just spent all that time making your base, better get some defences up!
 
-Start with Laser and Tier2, try to get the resources to get Tier4 turrets.
+Start with Laser and Tier2, try to get the resources to get Tier4 turrets, these will require Primal Boss Farming.
 
 > Tip: S+ Autocrafters can make ammo quickly.
 
