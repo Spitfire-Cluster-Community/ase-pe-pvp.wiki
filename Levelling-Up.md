@@ -12,8 +12,8 @@ Embark on your adventure by leveling up your character stats:
 
 > [!CAUTION]
 > Do not put more than 254 points into a stat or it will reset. The maximum values are:
-> - Health 63600%.
-> - Meelee 12850%.
+> - Health 63600%
+> - Meelee 12850%
 > - Speed 1243%
 
 
