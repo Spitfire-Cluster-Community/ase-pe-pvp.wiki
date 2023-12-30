@@ -7,7 +7,10 @@ Embark on your adventure by leveling up your character stats:
 > [!NOTE]
 > At level 500 you unlock tek automatically. Other engrams can be unlocked by making an engram pod from automated ark, then using learn all engrams from it's radial menu.
 
-> [!WARNING]
+> [!IMPORTANT]
+> Levelling past level 40 will remove your New Player protection. See [PvP Protection](PvP-Protection).
+
+> [!CAUTION]
 > Do not put more than 254 points into a stat or it will reset. The maximum values are:
 > - Health 63600%.
 > - Meelee 12850%.
