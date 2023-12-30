@@ -23,8 +23,10 @@ This section will explain how to evolve a Darkstar Creature.
 - **Eternal Alpha Kibble**
   - \[craft in: Saddled Eternal Anlylo\] (in starter pack)
   - Can also buy from shop.
+- **Essence of Wyvern**, **Essence of Rhino**, **Essence of Giga**, **Essence of Bigfoot**, **Essence of Mammoth**
+  - \[drops from: Mystical Bosses\]
 
-- Essence of Wyvern, etc
+
 - Summoning Reagent
 - In-Dominus Token
 - Mystery Substance
