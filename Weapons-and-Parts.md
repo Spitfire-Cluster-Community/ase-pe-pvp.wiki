@@ -1,10 +1,13 @@
-In the Spitfire Cluster servers there is a unique weapon system that allows you to upgrade various weapons from Tier 1-4, some even offering a Legendary tier. In addition weapons can have different attachments.
+In the Spitfire Cluster servers there is a unique weapon system that allows you to upgrade various weapons from Tier 1-4, some even offering a Legendary tier. 
+
 
 ## Where do I get weapon parts and attachments?
 
 Weapons parts and attachments can be found in beaver dams or supply drops.
 
 ## How to add an attachment to a weapon 
+
+Attachments are required to upgrade some weapons to the Legendary tier. They can also be manually added at any tier.
 
 > todo - check this process 
 
