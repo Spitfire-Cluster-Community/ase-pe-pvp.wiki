@@ -16,22 +16,28 @@ This section will explain how to evolve a Darkstar Creature.
   - Used to craft some materials needed for evolution
 
 
+## How to get the materials for the upgrade:
 
 - **Eternal Kibble**
-  - \[craft in: Saddled Eternal Anlylo\] (in starter pack)
+  - \[craft in: Saddled Eternal Anlylo\] (in starter kit)
   - also see [youtube - How to get Eternal Kibble | Spitfire Cluster](https://www.youtube.com/watch?v=3iwI2IeBDCg)  
 - **Eternal Alpha Kibble**
-  - \[craft in: Saddled Eternal Anlylo\] (in starter pack)
+  - \[craft in: Saddled Eternal Anlylo\] (in starter kit)
   - Can also buy from shop.
+- **Summoning Reagent**
+  - \[craft in: Eternal Workbench\]
 - **Essence of Wyvern**, **Essence of Rhino**, **Essence of Giga**, **Essence of Bigfoot**, **Essence of Mammoth**
   - \[drops from: Mystical Bosses\]
+- **Dino Heart**
+  - \[craft in: Eternal Resource Converter\]
+- **Dino DNA**
+  - \[craft in: Eternal Resource Converter\]
+- **Mystery Element**
+  - \[drops from: Darkstar Boss\]
+- **Dino Blood**
+  - \[craft in: Eternal Resource Converter\]
 
-
-- Summoning Reagent
 - In-Dominus Token
-- Mystery Substance
-- Dino Heart
-- Dino DNA
 - Prime Dino Blood
 - Generic Artifact 
 
@@ -42,8 +48,7 @@ This section will explain how to evolve a Darkstar Creature.
   - craft the required items in an **Eternal Converter**
   - also see [youtube - How to make Eternal Meats! | Spitfire Cluster](https://www.youtube.com/watch?v=XLv0o4lQrHo)
 
-- **Dino Blood**
-  - \[craft in: Eternal Resource Converter\]
+
 - **EVo Compy Summon Reagent**
   - \[craft in: Eternal Boss Summoner > Summons > Other\]
   - consume this to summon an EVo Compy
