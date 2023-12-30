@@ -3,6 +3,7 @@
 - [Modpack](Modpack)
 - [Help Menu](Help-Menu)
 - [Shop Menu](Shop-Menu)
+- [Common Issues](Common-Issues)
 
 ## Guides
 - [Levelling Up](Levelling-Up)
