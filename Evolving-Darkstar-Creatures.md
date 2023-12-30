@@ -51,4 +51,3 @@ You should first see the [wiki.gg - Ark Eternal - Darkstar Creatures](https://ar
 ## Links
 
 - [youtube - How To Get DarkStar | Primal Eternal 1000x Spitfire Cluster](https://www.youtube.com/watch?v=OzeiUEp0ViQ)
-- [wiki.gg - Ark Eternal Darkstar Creatures](https://ark.wiki.gg/wiki/Mod:Ark_Eternal#DarkStar_Creatures)
