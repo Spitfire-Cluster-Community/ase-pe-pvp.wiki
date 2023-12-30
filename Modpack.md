@@ -46,22 +46,22 @@ And some others used to assist gameplay on Spitfire Cluster's servers:
 
 ### ARK Eternal
 
--Enabled dino damage to boss summoners
--WorkBenchcrafting speed: 2x
--Summoner crafting speed: 2x
--Forge Crafting speed: 100x
--Converter speed: 1000x
--Only one corpse recovery per player
+- Enabled dino damage to boss summoners
+- WorkBenchcrafting speed: 2x
+- Summoner crafting speed: 2x
+- Forge Crafting speed: 100x
+- Converter speed: 1000x
+- Only one corpse recovery per player
 
 ### Primal Fear
 
--Enabled Celestial breeding
--Enabled Demonic breeding
--Enabled Chaos breeding
--Enabled Spirit breeding
--Disabled Nuka Dodos
--Disabled Rocket Kairuku
--No Rider Protection
+- Enabled Celestial breeding
+- Enabled Demonic breeding
+- Enabled Chaos breeding
+- Enabled Spirit breeding
+- Disabled Nuka Dodos
+- Disabled Rocket Kairuku
+- No Rider Protection
 
 ### Upgrade My Dino
 
