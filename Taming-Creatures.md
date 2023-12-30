@@ -1,7 +1,7 @@
 > [!WARNING]
 > UNDER CONSTRUCTION
 
-## Useful weapons
+## Useful Weapons
 
 - **Tranq Bola**
   - \[craft in: Personal Inventory\]
@@ -9,3 +9,11 @@
 - **Spitfire Tranq Pike**
   - \[craft in: Spitfire Armory\]
   - Adds torpor to enemies when they are hit.
+
+## Useful Items
+
+- **Instatame Meat**
+  - \[craft in: Eternal Workbench\]
+  - will instatame any dino in the Eternal mod
+  - craft the required items in an **Eternal Converter**
+  - also see [youtube - How to make Eternal Meats! | Spitfire Cluster](https://www.youtube.com/watch?v=XLv0o4lQrHo)
