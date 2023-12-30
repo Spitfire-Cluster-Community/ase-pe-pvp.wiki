@@ -10,6 +10,10 @@
   - \[craft in: Spitfire Armory\]
   - Adds torpor to enemies when they are hit.
 
+- **Spitfire Tek Bow**
+  - \[craft in: Spitfire Armory\]
+  - Use with tranq arrow.
+
 ## Useful Items
 
 - **Instatame Meat**
