@@ -24,6 +24,16 @@ This section will explain how to evolve a Darkstar Creature.
   - \[craft in: Saddled Eternal Anlylo\] (in starter pack)
   - Can also buy from shop.
 
+- Essence of Wyvern, etc
+- Summoning Reagent
+- In-Dominus Token
+- Mystery Substance
+- Dino Heart
+- Dino DNA
+- Prime Dino Blood
+- Generic Artifact 
+
+
 - **Instatame Meat**
   - \[craft in: Eternal Workbench\]
   - will instatame any dino in the Eternal mod
