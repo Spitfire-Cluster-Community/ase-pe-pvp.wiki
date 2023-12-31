@@ -15,11 +15,8 @@ Spitfire Cluster offers a fantastic range of protection options for new and offl
 - A 4 minute cooldown will begin after entering combat or structure is destroyed.
 - You can only use the `/suicide` command when not in pvp cooldown, handcuffed or knocked out.
 
-## Protection Structures
+## Hide Inside a Fake Rock
 
-- **MAGA ORP**
-  - \[craft in: Personal Inventory\]
-  - Provides offline raid protection within it's range.
 - **Camo Projector**
   - \[craft in: Personal Inventory\]
   - Projects a mesh that looks like a rock. Place it, hold E > Open Menu > Set: X/Y/X=0 and Size X/Y/Z=1 - then configure to suit.
@@ -30,9 +27,10 @@ Spitfire Cluster offers a fantastic range of protection options for new and offl
 
 ## Offline Raid Protection
 
-- Kicks in after 1 hour, or 2 hours if in recent PvP combat
-- Boosted Turret Damage when ORP is active
-- Boosted Structure Health when ORP is active
-- Maximum of 5 days of ORP protection
-
-> Todo: Clarify if this ORP is the same as the one provided by the MAGA ORP structure, or if this is a global protection.
+- **MAGA ORP**
+  - \[craft in: Personal Inventory\]
+  - Provides offline raid protection within it's range.
+  - Kicks in after 1 hour, or 2 hours if in recent PvP combat.
+  - Boosted Turret Damage when ORP is active.
+  - Boosted Structure Health when ORP is active.
+  - Maximum of 5 days of ORP protection.
