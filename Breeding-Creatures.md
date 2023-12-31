@@ -19,10 +19,20 @@ cross breed and merge all the stats into one creature.
 > [!CAUTION]
 > Don't go too high or it resets all stats!
 
-useful potions:
-- Breeding Reset / Mating / Gestation - insta breed
-- Max XP Potion - insta level.
-- Eternal Resurrection Stone - creature death recovery
+## Useful Items
+
+- **Breeding Reset Potion**
+  - Instantly resets breeding cooldown.
+- **Mating Potion**
+  - Instantly causes mating to complete.
+- **Gestation Potion**
+  - Instantly causes gestation.
+- **Max XP Potion**
+  - Instantly level all levels.
+- **Dino Mindwipe Potion**
+  - Resets levels on a tamed creature.
+- **Eternal Resurrection Stone**
+  - Creature death recovery.
 
 ## How to get perfect imprint
 
