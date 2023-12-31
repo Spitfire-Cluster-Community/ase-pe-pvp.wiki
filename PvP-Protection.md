@@ -1,14 +1,9 @@
-> [!WARNING]
-> UNDER CONSTRUCTION
-
 Spitfire Cluster offers a fantastic range of protection options for new and offline players. They are not intended to make your base unraidable, but they will offer protection to help you start with some safety.
 
 ## New Player Protection
 
 - Protection for the first 24 hours or level 40.
 - Protection can also be provided if you are wiped. Create a ticket in discord with a screenshot of the tribe log to request protection after a wipe.
-
-> Todo: Clarify what protection this provides.
 
 ## PvP Cooldown
 
