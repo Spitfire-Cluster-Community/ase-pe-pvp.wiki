@@ -19,8 +19,8 @@ You can make the Spitfire Essence seeds in the **Spitfire Crop Bench**, or kill 
     - Tier 1-4: uses fertalizer and water grows seeds into resources
 - **Tek Crop Plot** (2 tiers)
     - \[craft in: Spitfire Crop Bench\]
-    - Tier 1: powerless, fertless and waterless crop growth with faster crop growth - available at `/shop`
-    - Tier 2: duplicates most items (some items are blacklisted) - available at `/shop`
+    - Tier 1: powerless, fertless and waterless crop growth with faster crop growth - available at [Shop Menu](https://github.com/Spitfire-Cluster-Community/ase-pe-pvp/wiki/Shop-Menu)
+    - Tier 2: duplicates most items (some items are blacklisted) - available at [Shop Menu](https://github.com/Spitfire-Cluster-Community/ase-pe-pvp/wiki/Shop-Menu)
 
 ## Links
 
