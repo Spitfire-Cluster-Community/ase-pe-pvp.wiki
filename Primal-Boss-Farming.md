@@ -29,3 +29,8 @@ Also see [fandom - Mod:Primal Fear/Armor](https://ark.fandom.com/wiki/Mod:Primal
 > [!TIP]
 > Use **Upgrade Station** to salvage armour into **Broken Pieces**. Use **Tek Crop Plot** to duplicate the pieces.
 > Use **Tek Crop Plot** to duplicate the club and then use **Upgrade Station** to salvage it into **Unknown Substance**.
+
+## Links
+
+- [youtube - How to Get Origin Armour!](https://www.youtube.com/watch?v=BjIHss-7cec)
+- [youtube - How To Get Broken Pieces | Primal Eternal Spitfire Cluster](https://www.youtube.com/watch?v=Leya50kUc8Q)
