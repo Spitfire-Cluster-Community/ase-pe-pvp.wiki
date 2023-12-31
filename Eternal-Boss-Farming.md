@@ -1,24 +1,21 @@
 > [!WARNING]
 > UNDER CONSTRUCTION
 
-
-## Eternal Bosses
-
 Also see [fandom mod:Ark Eternal/Loot Item Sets](https://ark.fandom.com/wiki/Mod:Ark_Eternal/Loot_Item_Sets).
 
-### Structures
+## Structures
 
 - **Boss Summoner** and **Boss Summoner (Hard Mode)** and **Boss Summoner (God Mode)**
   - \[crafted in: Eternal Workbench\]
   - Summons bosses.
 
-### Item Drops
+## Item Drops
 
 - **God Shrines**
   - \[drops from: ???\]
   - Automatically generates materials.
 
-### Armour Drops
+## Armour Drops
 
 - **Eternal** (armor: ???-14000)
   - \[drops from: EndBoss\]
@@ -28,7 +25,7 @@ Also see [fandom mod:Ark Eternal/Loot Item Sets](https://ark.fandom.com/wiki/Mod
   - \[drops from: EndBoss\]
   - Unbreakable.
 
-### Creature Drops
+## Creature Drops
 
 - Terra Nova kill the terra nova boss from the summoner, a tamable one has a chance to drop.
 - Bacon Overload - evolve see comments https://youtu.be/FAPluOMig7I?si=ySIq1yRXMPGgXl6A
