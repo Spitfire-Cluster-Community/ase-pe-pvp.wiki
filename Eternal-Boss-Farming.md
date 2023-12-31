@@ -34,38 +34,6 @@ Also see [fandom mod:Ark Eternal/Loot Item Sets](https://ark.fandom.com/wiki/Mod
 - Bacon Overload - evolve see comments https://youtu.be/FAPluOMig7I?si=ySIq1yRXMPGgXl6A
 - Bacon Armageddon - from Bacon Nemesis, tame with Bacon Arrow - todo - not sure how to get this...
 
-
-## Primal Bosses
-
-The Primal Bosses will drop items required to make special Spitfire items such as the Tier4 Turret.
-
-You will have to defeat the early bosses to obtain tokens needed to summon later bosses.
-
-Also see [fandom - Mod:Primal Fear/Armor](https://ark.fandom.com/wiki/Mod:Primal_Fear/Armor).
-
-### Structures
-
-- **Primal Smithy**
-    - \[craft in: Personal Inventory\]
-    - Crafts Primal summoners.
-
-### Armour Drops
-
-- **Origin** (armor: ???-????)
-  - \[drops from: Origin Creatures\]
-- **Demonic** (armor: ???-14106)
-  - \[drops from: Demonic Reaper Empress\]
-- **Celestial** (armor: ???-14106)
-  - \[drops from: Celestial Indominus Emperor\]
-- **Creator TEK** (armor: ???-10930)
-  - \[drops from: Pikkon the Creator\]
-- **Club Torch of Destruction**
-  - \[drops from: Pikkon's Revenge\]
-
-> [!TIP]
-> Use **Upgrade Station** to salvage armour into **Broken Pieces**. Use **Tek Crop Plot** to duplicate the pieces.
-> Use **Tek Crop Plot** to duplicate the club and then use **Upgrade Station** to salvage it into **Unknown Substance**.
-
 ## Links
 
 - [youtube - How to Get Origin Armour!](https://www.youtube.com/watch?v=BjIHss-7cec)
