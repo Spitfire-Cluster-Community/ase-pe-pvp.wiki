@@ -8,7 +8,7 @@ Spitfire Cluster offers a fantastic range of protection options for new and offl
 - Protection for the first 24 hours or level 40.
 - Protection can also be provided if you are wiped. Create a ticket in discord with a screenshot of the tribe log to request protection after a wipe.
 
-> Todo: Clarify what protection this provides and if it is still removed at level 40.
+> Todo: Clarify what protection this provides.
 
 ## PvP Cooldown
 
