@@ -29,6 +29,8 @@ cross breed and merge all the stats into one creature.
   - Instantly causes gestation.
 - **Sex Change Potion**
   - Changes the gender of a tamed creature.
+- **Baby Potion**
+  - Allows you to imprint if you missed it.
 - **Max XP Potion**
   - Instantly level all levels.
 - **Dino Mindwipe Potion**
