@@ -21,7 +21,7 @@ Use the [Shop Menu](Shop-Menu) to claim one of your free Starter Kits. You will 
 - **Moth** and **Lymantria Saddle**
   - Early game flying transport.
 - **Ankylosaurus**
-  - Not sure what this is for, seems redundant.
+  - Early game metal farming.
 
 ## Starter Gear
 
