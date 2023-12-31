@@ -1,27 +1,27 @@
-> [!WARNING]
-> UNDER CONSTRUCTION
-> - [ ] update details of all items and creatures in starter kit
-
 Starting out can be very overwhelming with the multitude of tools, weapons and armour that are available. Here are some essential items to get you started.
 
 ## Starter Kit
 
 Use the [Shop Menu](Shop-Menu) to claim one of your free Starter Kits. You will receive a few tools and tames to help you with harvesting and processing basic resources.
 
-### Starter Kit Tools
-
 - **Spitfire Pick**
-  - like a normal pick or like eternal pick?
+  - A metal pick.
 - **Spitfire Hatchet**
-
-### Starter Kit Tames
-
-- **Eternal Anky**
+  - A metal hatchet.
+- **Awesome Spyglass**
+  - See creature stats.
+- **Soul Traps** x6
+  - Store tamed creatures in your inventory.
+- **Eternal Ankylo** and **Eternal Ankylo Saddle**
   - Saddle acts like a Forge.
-- **Eternal Doed**
+- **Eternal Doedicurus** and **Eternal Doedicurus Saddle**
   - Saddle acts like a Mortar and Pestle
-- **Eternal Stego**
+- **Eternal Stegosaurus** and **Eternal Stegosaurus Saddle**
   - Harvests additional resource types when gathering resources.
+- **Moth** and **Lymantria Saddle**
+  - Early game flying transport.
+- **Ankylosaurus**
+  - Not sure what this is for, seems redundant.
 
 ## Starter Gear
 
@@ -44,22 +44,25 @@ The following provides a guide to some essential and useful items.
 - **Eternal Workbench**
   - \[craft in: Personal Inventory\]
   - Used to craft Eternal items.
+- **Eternal Forge**
+  - \[craft in: Eternal Workbench\]
+  - Quickly smelt metal.
 - **Spitfire Armory**
   - \[craft in: Personal Inventory\]
   - Craft weapons, turrets, ammo, etc.
   - Also see [youtube Spitfire Armory Showcase](https://www.youtube.com/watch?v=Naniu1xnSMQ)
 - **AA Workbench**
-    - \[craft in: Personal Inventory\]
-    - Crafts other AA buildings.
+  - \[craft in: Personal Inventory\]
+  - Crafts other AA buildings.
 - **AA Auto Grill**
-    - \[craft in: AA Workbench\]
-    - Cooks meat in bulk.
+  - \[craft in: AA Workbench\]
+  - Cooks meat in bulk.
 - **AA Spoiling Bin**
-    - \[craft in: AA Workbench\]
-    - Spoils meat in bulk.
+  - \[craft in: AA Workbench\]
+  - Spoils meat in bulk.
 - **AA Cauldron**
-    - \[craft in: AA Workbench\]
-    - Cooks recipes quickly (eg Mindwipe).
+  - \[craft in: AA Workbench\]
+  - Cooks recipes quickly (eg Mindwipe).
 
 ### Tools
 
