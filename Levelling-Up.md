@@ -4,6 +4,10 @@ Embark on your adventure by leveling up your character stats:
 - **Level 4-16** - craft thatch foundations
 - **Level 16-500** - craft rafts
 
+The maximum level is 560.
+
+> TODO How to get to level 560?
+
 > [!NOTE]
 > At level 500 you unlock tek automatically. Other engrams can be unlocked by making an engram pod from automated ark, then using learn all engrams from it's radial menu.
 
