@@ -1,7 +1,18 @@
-> [!WARNING]
-> UNDER CONSTRUCTION
+Found a base you want to raid?  Create a nearby FOB (Forward Operating Base) and then find a way to destroy the base defence.
 
-Todo - how to get, why are they useful?
+## FOB Structures
+
+You will be expecting to die a lot, so create a place to respawn and retrieve your gear.
+
+- S+ Simple Bed
+- Awesome Teleporter
+- Defence (Generator, Turrets, etc)
+
+## Basic Strategy
+
+Soaking turrets (using strong tames to drain turrets) won't work here due to how powerful the turrets are.
+
+A basic strategy is to use fast creatures like Terra Nova's to create meat walls to block line of sight and allow you to run at turrets.
 
 ## Spyglasses
 
@@ -53,6 +64,8 @@ Todo - how to get, why are they useful?
   - \[craft in: Spitfire Armory\]
   - Increase melee damage.
 
+> TODO: Was there a youtube video about consumables?
+
 ## Creature Armour
 
 - Saddle
@@ -80,13 +93,4 @@ Todo - how to get, why are they useful?
   - \[craft in: Spitfire Armory\]
   - Todo - need to test if this works.
 
-## TODO
-
-> Was there a youtube video about consumables?
-
-> Raiding wise. Nova's and shit like that. Meat run walls and turrets.
-
-> You ain't soaking on this server due to how op Dino's were to soak. So turrets are cranked.
-
-> For ratholes use Smaller Potions on Dinos. Use them on larger Dino's to raid ratholes. 
 
