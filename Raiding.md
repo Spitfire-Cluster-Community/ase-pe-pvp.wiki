@@ -3,15 +3,24 @@
 
 Todo - how to get, why are they useful?
 
+## Spyglasses
+
+- **Awesome Spyglass**
+  - Outlines nearby turrets and enemies.
+- **Arkomatic Spyglass**
+  - Shows structure info and owner.
+- **Eternal Spyglass**
+  - Shows creature info.
+
 ## Movement Potions
 
-- 2x Smaller Potion
+- **2x Smaller Potion**
   - Makes you or your tame smaller.
   - Effects bite range.
-- 2x Larger Potion
+- **2x Larger Potion**
   - Makes you or your tame larger.
   - Effects bite range.
-- Feather Potion
+- **Feather Potion**
   - Allows you or your tame to fly.
 
 ## Health Potions
