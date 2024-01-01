@@ -35,6 +35,15 @@ Todo - how to get, why are they useful?
 ## Player Armour
 
 - any tips?
+- need to test
+  - naked
+  - eternal ghillie
+  - eternal (flak)
+  - eternal tek
+  - origin
+  - demonic
+  - celestial
+  - creator tek
 
 ## Weapons
 
