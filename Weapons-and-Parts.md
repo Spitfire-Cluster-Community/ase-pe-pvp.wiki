@@ -2,6 +2,8 @@ In the Spitfire Cluster servers there is a unique weapon system that allows you 
 
 ## Which weapons are available?
 
+The following weapons can be crafted at the **Spitfire Armory**.
+
 ### Melee Weapons
 
 - **Pike**
