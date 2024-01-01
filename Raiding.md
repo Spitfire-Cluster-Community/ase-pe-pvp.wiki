@@ -12,7 +12,7 @@ You will be expecting to die a lot, so create a place to respawn and retrieve yo
 
 Soaking turrets (using strong tames to drain turrets) won't work here due to how powerful the turrets are.
 
-A basic strategy is to use fast creatures like Terra Nova's to create meat walls to block line of sight and allow you to run at turrets.
+A basic strategy is to use fast creatures like Novas to create meat walls to block line of sight and allow you to run at turrets.
 
 ## Spyglasses
 
