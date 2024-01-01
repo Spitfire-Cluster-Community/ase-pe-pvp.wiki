@@ -8,6 +8,17 @@ Start with Laser and Tier2, try to get the resources to get Tier4 turrets, these
 > [!TIP]
 > S+ Autocrafters can make ammo quickly.
 
+## Turret Testing
+
+| Turret | Ammo     | Armour      | Outcome |
+| --- | --- | --- | --- |
+| Tier2  | Normal   | Eternal Tek | Easily survive |
+| Tier2  | Arcane   | Eternal Tek | Trippy effects |
+| Tier2  | Electric | Eternal Tek | Easily survive |
+| Tier2  | Ice      | Eternal Tek | Easily survive |
+| Tier2  | Fire     | Eternal Tek | 1-Hit Death    |
+| Tier2  | AP       | Eternal Tek | 1-Hit Death    |
+
 ## Links
 
 - [youtube - All about turrets Spitfire Cluster 1000x](https://www.youtube.com/watch?v=Xg38wURfe2I)
