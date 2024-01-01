@@ -92,5 +92,5 @@ A basic strategy is to use fast creatures like Novas to create meat walls to blo
 - **Jamming Cruise Missle**
   - \[craft in: Spitfire Armory\]
   - Todo - need to test if this works.
-
+- EMP - test this
 
