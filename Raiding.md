@@ -17,7 +17,7 @@ Todo - how to get, why are they useful?
 - **2x Smaller Potion**
   - Makes you or your tame smaller.
   - Effects bite range.
-- **2x Larger Potion**
+- ~~**2x Larger Potion**~~ - removed?
   - Makes you or your tame larger.
   - Effects bite range.
 - **Feather Potion**
@@ -43,7 +43,6 @@ Todo - how to get, why are they useful?
 
 ## Player Armour
 
-- any tips?
 - need to test
   - naked
   - eternal ghillie
