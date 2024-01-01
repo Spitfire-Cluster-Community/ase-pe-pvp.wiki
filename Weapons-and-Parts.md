@@ -2,16 +2,22 @@ In the Spitfire Cluster servers there is a unique weapon system that allows you 
 
 ## Which weapons are available?
 
+### Melee Weapons
+
+- **Pike**
+- **Electric Pike**
+- **Tranq Pike**
+- **Fire Pike**
+- **Ice Pike**
+- **Tekclaws**
+- **Arcane Sword**
+
+## Ranged Weapons
+
 - **AKM**
 - **MK18**
 - **Tek Cannon**
 - **Bow**
-- **Tekclaws**
-- **Tranq Pike**
-- **Fire Pike**
-- **Electric Pike**
-- **Pike**
-- **Ice Pike**
 - **Crossbow**
 - **Pistol**
 - **Longneck Rifle**
@@ -20,7 +26,6 @@ In the Spitfire Cluster servers there is a unique weapon system that allows you 
 - **Net Launcher**
 - **Harpoon Launcher**
 - **MP5A2**
-- **Arcane Sword**
 - **Fab Pistol**
 - **Pump Shotgun**
 - **Assault Rifle**
