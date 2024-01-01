@@ -17,6 +17,5 @@
 - [Primal Boss Farming](Primal-Boss-Farming)
 - [Eternal Boss Farming](Eternal-Boss-Farming)
 - [Evolving Darkstar Creatures](Evolving-Darkstar-Creatures)
-- [Consumables](Consumables)
 - [Turrets](Turrets)
 - [Raiding](Raiding)
