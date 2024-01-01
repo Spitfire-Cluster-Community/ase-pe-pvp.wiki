@@ -45,6 +45,10 @@ The following weapons can be crafted at the **Spitfire Armory**.
 - **Tek Pistol**
 - **Tek Grenade Launcher**
 
+### Other
+
+- **C4**
+
 ## Where do I get weapon parts and attachments?
 
 Weapons parts and attachments can be found in beaver dams or supply drops.
