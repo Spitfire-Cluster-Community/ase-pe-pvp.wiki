@@ -12,7 +12,7 @@ In the Spitfire Cluster servers there is a unique weapon system that allows you 
 - **Tekclaws**
 - **Arcane Sword**
 
-## Ranged Weapons
+### Ranged Weapons
 
 - **AKM**
 - **MK18**
