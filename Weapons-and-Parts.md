@@ -1,5 +1,42 @@
 In the Spitfire Cluster servers there is a unique weapon system that allows you to upgrade various weapons from Tier 1-4, some even offering a Legendary tier. 
 
+## Which weapons are available?
+
+- **AKM**
+- **MK18**
+- **Tek Cannon**
+- **Bow**
+- **Tekclaws**
+- **Tranq Pike**
+- **Fire Pike**
+- **Electric Pike**
+- **Pike**
+- **Ice Pike**
+- **Crossbow**
+- **Pistol**
+- **Longneck Rifle**
+- **Double Barrel Shotgun**
+- **Spas 12**
+- **Net Launcher**
+- **Harpoon Launcher**
+- **MP5A2**
+- **Arcane Sword**
+- **Fab Pistol**
+- **Pump Shotgun**
+- **Assault Rifle**
+- **Flamethrower**
+- **Compound Bow**
+- **Sniper Rifle**
+- **SVD Dragnov**
+- **Rocket Launcher**
+- **Minigun**
+- **Tek Railgun**
+- **EMP Shoulder Cannon**
+- **Tekrifle**
+- **Tekbow**
+- **Tek SMG**
+- **Tek Pistol**
+- **Tek Grenade Launcher**
 
 ## Where do I get weapon parts and attachments?
 
