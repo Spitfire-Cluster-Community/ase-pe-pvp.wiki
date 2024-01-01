@@ -23,7 +23,7 @@ Todo - how to get, why are they useful?
 - Fabled Health Potion
 - Primal Health Potion
 
-## Armour
+## Creature Armour
 
 - Saddle
   - Provides additional armour for your creature.
@@ -32,6 +32,9 @@ Todo - how to get, why are they useful?
   - \[drops from: Darkstar Boss \]
   - Provides additional armour for your creature.
 
+## Player Armour
+
+- any tips?
 
 ## TODO
 
