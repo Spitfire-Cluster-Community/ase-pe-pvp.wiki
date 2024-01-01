@@ -29,12 +29,18 @@ Todo - how to get, why are they useful?
   - Provides additional armour for your creature.
   - You can max out the armour stat using the [Upgrade Station](Upgrading-Items#how-to-upgrade-an-item-to-max-stats).
 - Stone Armor Stones
-  - \[drops from: Darkstar Boss \]
+  - \[drops from: Darkstar Boss\]
   - Provides additional armour for your creature.
 
 ## Player Armour
 
 - any tips?
+
+## Weapons
+
+- **Jamming Cruise Missle**
+  - \[craft in: Spitfire Armory\]
+  - Todo - need to test if this works.
 
 ## TODO
 
