@@ -5,8 +5,14 @@ Todo - how to get, why are they useful?
 
 ## Movement Potions
 
-- Small Potion
+- 2x Smaller Potion
+  - Makes you or your tame smaller.
+  - Effects bite range.
+- 2x Larger Potion
+  - Makes you or your tame larger.
+  - Effects bite range.
 - Feather Potion
+  - Allows you or your tame to fly.
 
 ## Health Potions
 
@@ -16,6 +22,15 @@ Todo - how to get, why are they useful?
 - Apex Health Potion
 - Fabled Health Potion
 - Primal Health Potion
+
+## Armour
+
+- Saddle
+  - Provides additional armour for your creature.
+  - You can max out the armour stat using the [Upgrade Station](Upgrading-Items#how-to-upgrade-an-item-to-max-stats).
+- Stone Armor Stones
+  - \[drops from: Darkstar Boss \]
+  - Provides additional armour for your creature.
 
 
 TODO there was a youtube video about this
