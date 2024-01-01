@@ -8,7 +8,8 @@ Start with Laser and Tier2, try to get the resources to get Tier4 turrets, these
 > [!TIP]
 > S+ Autocrafters can make ammo quickly.
 
-Also see 
+## Links
+
 - [youtube - All about turrets Spitfire Cluster 1000x](https://www.youtube.com/watch?v=Xg38wURfe2I)
 - [youtube - Season 35 Primal Eternal Ice Cave Tour | Spitfire Cluster](https://www.youtube.com/watch?v=62KzscWwIMA)
 - [youtube - Primal Eternal 1000x Season 34 Alpha Base](https://www.youtube.com/watch?v=mr7DMzcr_0A)
