@@ -13,7 +13,7 @@ Also see [fandom - Mod:Primal Fear/Armor](https://ark.fandom.com/wiki/Mod:Primal
     - \[craft in: Personal Inventory\]
     - Crafts Primal summoners.
 
-## Armour Drops
+## Armor Drops
 
 - **Origin** (armor: ???-????)
   - \[drops from: Origin Creatures\]
@@ -27,10 +27,10 @@ Also see [fandom - Mod:Primal Fear/Armor](https://ark.fandom.com/wiki/Mod:Primal
   - \[drops from: Pikkon's Revenge\]
 
 > [!TIP]
-> Use **Upgrade Station** to salvage armour into **Broken Pieces**. Use **Tek Crop Plot** to duplicate the pieces.
+> Use **Upgrade Station** to salvage armor into **Broken Pieces**. Use **Tek Crop Plot** to duplicate the pieces.
 > Use **Tek Crop Plot** to duplicate the club and then use **Upgrade Station** to salvage it into **Unknown Substance**.
 
 ## Links
 
-- [youtube - How to Get Origin Armour!](https://www.youtube.com/watch?v=BjIHss-7cec)
+- [youtube - How to Get Origin Armor!](https://www.youtube.com/watch?v=BjIHss-7cec)
 - [youtube - How To Get Broken Pieces | Primal Eternal Spitfire Cluster](https://www.youtube.com/watch?v=Leya50kUc8Q)
