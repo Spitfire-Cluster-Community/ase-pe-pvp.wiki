@@ -1,4 +1,4 @@
-Using structures from the Upgrade Station mod you can max out the stats of tools, weapons and armour.
+Using structures from the Upgrade Station mod you can max out the stats of tools, weapons and armor.
 
 ## How to upgrade an item to max stats
 
