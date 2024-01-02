@@ -22,7 +22,10 @@ Start with Laser and Tier2, try to get the resources to get Tier4 turrets, these
 | Bola Turret | <100 | Single | Can bola any creatures and players. |
 
 > [!IMPORTANT]
-> Set LRM to target Players/Tames/Players&Tames Only or it targets wilds in huge AOE and causes server lag.
+> Set LRM to target `Players/Tames/Players&Tames Only` or it targets wilds in huge AOE and causes server lag.
+
+> [!NOTE]
+> Spitfire turrets account for armor from a saddle or stone, but resistance from the creature does not count. A creature with 90% resistance and a Dodo with 0% will get hit the same.
 
 ## Turret Testing
 
