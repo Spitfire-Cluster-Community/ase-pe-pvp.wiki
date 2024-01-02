@@ -4,7 +4,7 @@ Embark on your adventure by levelling up your character stats:
 | --- | --- |
 | 1-3 | Collect some resources. |
 | 4-15 | Craft thatch foundations. |
-| 16-500 | Craft rafts. |
+| 16-500 | Craft rafts or Spitfire Spears. |
 | 501-560 | Consume items from **Ascender** |
 
 > [!NOTE]
