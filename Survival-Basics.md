@@ -1,4 +1,4 @@
-Starting out can be very overwhelming with the multitude of tools, weapons and armour that are available. Here are some essential items to get you started.
+Starting out can be very overwhelming with the multitude of tools, weapons and armor that are available. Here are some essential items to get you started.
 
 ## Starter Kit
 
@@ -91,11 +91,11 @@ The following provides a guide to some essential and useful items.
   - \[craft in: Spitfire Armory\]
   - Upgradable weapon which adds torpor to enemies.
 
-### Armour
+### Armor
 
 - **Eternal Ghillie** (armor: 600-8464)
   - \[craft in: Eternal Workbench\]
-  - Unbreakable armour.
+  - Unbreakable.
 - **Eternal Glider**
   - \[craft in: Eternal Workbench\]
   - Fly around the map.
