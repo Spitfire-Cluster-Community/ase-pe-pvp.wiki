@@ -66,16 +66,16 @@ A basic strategy is to use fast creatures like Novas to create meat walls to blo
 
 > TODO: Was there a youtube video about consumables?
 
-## Creature Armour
+## Creature Armor
 
 - Saddle
-  - Provides additional armour for your creature.
-  - You can max out the armour stat using the [Upgrade Station](Upgrading-Items#how-to-upgrade-an-item-to-max-stats).
+  - Provides additional armor for your creature.
+  - You can max out the armor stat using the [Upgrade Station](Upgrading-Items#how-to-upgrade-an-item-to-max-stats).
 - Stone Armor Stones
   - \[drops from: Darkstar Boss\]
-  - Provides additional armour for your creature.
+  - Provides additional armor for your creature.
 
-## Player Armour
+## Player Armor
 
 - need to test
   - naked
