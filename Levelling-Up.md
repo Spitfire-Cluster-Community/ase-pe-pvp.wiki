@@ -7,6 +7,8 @@ Embark on your adventure by leveling up your character stats:
 The maximum level is 560.
 
 > TODO How to get to level 560?
+> Ascension structure from eternal. Gives all ascension items just eat them.
+
 
 > [!NOTE]
 > At level 500 you unlock tek automatically. Other engrams can be unlocked by making an engram pod from automated ark, then using learn all engrams from it's radial menu.
