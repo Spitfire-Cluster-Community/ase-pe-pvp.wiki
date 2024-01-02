@@ -21,6 +21,9 @@ Start with Laser and Tier2, try to get the resources to get Tier4 turrets, these
 | Ice Cannon | 1M | AOE | Applies an 80% slow buff on hit. |
 | Bola Turret | <100 | Single | Can bola any creatures and players. |
 
+> [!IMPORTANT]
+> Set LRM to target Players/Tames/Players&Tames Only or it targets wilds in huge AOE and causes server lag.
+
 ## Turret Testing
 
 | Turret | Ammo     | Armour      | Outcome |
