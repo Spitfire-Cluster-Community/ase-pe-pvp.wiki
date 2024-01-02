@@ -5,6 +5,10 @@ Spitfire Cluster offers a fantastic range of protection options for new and offl
 - Protection for the first 24 hours or level 40.
 - Protection can also be provided if you are wiped. Create a ticket in discord with a screenshot of the tribe log to request protection after a wipe.
 
+## Raid Protection
+
+Raid Protection automatically kicks in on day 2 or 3 of wipe for 24 hours for all players.  This prevents structures being destroyed while they are offline.
+
 ## PvP Cooldown
 
 - A 4 minute cooldown will begin after entering combat or structure is destroyed.
