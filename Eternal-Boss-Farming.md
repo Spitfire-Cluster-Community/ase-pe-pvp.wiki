@@ -15,7 +15,7 @@ Also see [fandom mod:Ark Eternal/Loot Item Sets](https://ark.fandom.com/wiki/Mod
   - \[drops from: ???\]
   - Automatically generates materials.
 
-## Armour Drops
+## Armor Drops
 
 - **Eternal** (armor: ???-14000)
   - \[drops from: EndBoss\]
