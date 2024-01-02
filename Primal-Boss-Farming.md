@@ -1,5 +1,3 @@
-The Primal Bosses will drop items required to make special Spitfire items such as the Tier4 Turret.
-
 You will have to defeat the early bosses to obtain tokens needed to summon later bosses.
 
 Also see [fandom - Mod:Primal Fear/Armor](https://ark.fandom.com/wiki/Mod:Primal_Fear/Armor).
