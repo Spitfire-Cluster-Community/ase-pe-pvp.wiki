@@ -51,7 +51,7 @@ The following weapons can be crafted at the **Spitfire Armory**.
 
 ## Where do I get weapon parts and attachments?
 
-Weapons parts and attachments can be found in beaver dams or supply drops.
+Weapons parts and attachments can be found in Beaver Dams as well as Supply Drops and Loot Crates (in caves/ocean).
 
 ## How to add an attachment to a weapon 
 
