@@ -8,6 +8,19 @@ Start with Laser and Tier2, try to get the resources to get Tier4 turrets, these
 > [!TIP]
 > S+ Autocrafters can make ammo quickly.
 
+## Turret Info
+
+| Turret | Base Damage | Target | Features |
+| --- | --- | --- | --- |
+| T1 Turret | 1M | Single | - |
+| T2 Turret | 5M | Single | - |
+| T3 Turret | 50M | Single | - |
+| T4 Turret | 150M | Single | All ammo is considered AP. Does not need power. |
+| Laser Turret | 45% of Max Health | Single | Slow fire rate (charges up to fire) |
+| LRM Turret | 75K | AOE | Long Range |
+| Ice Cannon | 1M | AOE | Applies an 80% slow buff on hit. |
+| Bola Turret | <100 | Single | Can bola any creatures and players. |
+
 ## Turret Testing
 
 | Turret | Ammo     | Armour      | Outcome |
