@@ -15,16 +15,6 @@ Spitfire Cluster offers a fantastic range of protection options for new and offl
 - A 4 minute cooldown will begin after entering combat or structure is destroyed.
 - You can only use the `/suicide` command when not in pvp cooldown, handcuffed or knocked out.
 
-## Hide Inside a Fake Rock
-
-- **Camo Projector**
-  - \[craft in: Personal Inventory\]
-  - Projects a mesh that looks like a rock. Place it, hold E > Open Menu > Set: X/Y/X=0 and Size X/Y/Z=1 - then configure to suit.
-  - Also see [youtube - How to setup the Spitfire Camo Projector | Spitfire Cluster](https://www.youtube.com/watch?v=_ZFBm5mqcb0)
-
-> [!CAUTION]
-> The **Camo Projector** mesh will disappear at a range where the other structures in your base are still visible. Try to build it in an area that can't easily be viewed from afar.
-
 ## Offline Raid Protection
 
 - **MAGA ORP**
@@ -34,3 +24,13 @@ Spitfire Cluster offers a fantastic range of protection options for new and offl
   - Boosted Turret Damage when ORP is active.
   - Boosted Structure Health when ORP is active.
   - Maximum of 5 days of ORP protection.
+
+## Fake Rocks
+
+- **Camo Projector**
+  - \[craft in: Personal Inventory\]
+  - Projects a mesh that looks like a rock. Place it, hold E > Open Menu > Set: X/Y/X=0 and Size X/Y/Z=1 - then configure to suit.
+  - Also see [youtube - How to setup the Spitfire Camo Projector | Spitfire Cluster](https://www.youtube.com/watch?v=_ZFBm5mqcb0)
+
+> [!CAUTION]
+> The **Camo Projector** mesh will disappear at a range where the other structures in your base are still visible. Try to build it in an area that can't easily be viewed from afar.
