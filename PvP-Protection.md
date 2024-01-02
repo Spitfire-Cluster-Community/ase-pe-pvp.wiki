@@ -7,7 +7,8 @@ Spitfire Cluster offers a fantastic range of protection options for new and offl
 
 ## Raid Protection
 
-Raid Protection automatically kicks in on day 2 or 3 of wipe for 24 hours for all players.  This prevents structures being destroyed while they are offline.
+- Automatically kicks in on day 2 or 3 of wipe for 24 hours for all players. 
+- Prevents structures being destroyed while the owner is offline.
 
 ## PvP Cooldown
 
