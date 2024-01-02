@@ -39,6 +39,9 @@ The following provides a guide to some essential and useful items.
   - \[craft in: Personal Inventory\]
   - Allows you to teleport around the map and corpse recovery.
 
+> [!TIP]
+> Place **Eternal Corpse Recovery** on a thatch foundation so that it decays.  This will allow you to place another if you forget the original location.
+
 ### Early Crafting
 
 - **Eternal Workbench**
