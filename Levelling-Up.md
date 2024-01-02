@@ -17,7 +17,7 @@ Embark on your adventure by levelling up your character stats:
 > Do not put more than 254 points into a stat or it will reset. The maximum values are:
 > - Health 63600%
 > - Meelee 12850%
-> - Speed 1243% (shows later as 3729%)?
+> - Speed 1243% (armor like celestial/demonic may make this show as double - 3729%)
 > - Oxygen 76300
 
 ## Useful Items
