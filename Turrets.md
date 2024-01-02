@@ -29,7 +29,7 @@ Start with Laser and Tier2, try to get the resources to get Tier4 turrets, these
 
 ## Armor and Ammo Testing
 
-| Turret | Ammo     | Armour      | Outcome |
+| Turret | Ammo     | Armor      | Outcome |
 | --- | --- | --- | --- |
 | Tier2  | Normal   | Eternal Tek | Easily survive |
 | Tier2  | Arcane   | Eternal Tek | Trippy effects |
