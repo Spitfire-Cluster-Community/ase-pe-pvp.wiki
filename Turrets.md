@@ -27,7 +27,7 @@ Start with Laser and Tier2, try to get the resources to get Tier4 turrets, these
 > [!NOTE]
 > Spitfire turrets account for armor from a saddle or stone, but resistance from the creature does not count. A creature with 90% resistance and a Dodo with 0% will get hit the same.
 
-## Turret Testing
+## Armor and Ammo Testing
 
 | Turret | Ammo     | Armour      | Outcome |
 | --- | --- | --- | --- |
