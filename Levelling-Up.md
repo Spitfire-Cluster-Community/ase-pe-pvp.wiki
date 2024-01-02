@@ -1,13 +1,11 @@
 Embark on your adventure by levelling up your character stats: 
 
-- **Upto level 4** 
-  - Collect some resources.
-- **Upto level 16** 
-  - Craft thatch foundations.
-- **Upto level 500** 
-  - Craft rafts.
-- **Upto level 560** 
-  - Consume items from **Ascender**
+| Level | Strategy |
+| --- | --- |
+| 1-3 | Collect some resources. |
+| 4-15 | Craft thatch foundations. |
+| 16-500 | Craft rafts. |
+| 501-560 | Consume items from **Ascender** |
 
 > [!NOTE]
 > At level 500 you unlock tek automatically. Other engrams can be unlocked by making an engram pod from automated ark, then using learn all engrams from it's radial menu.
