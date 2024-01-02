@@ -1,6 +1,3 @@
-> [!WARNING]
-> UNDER CONSTRUCTION
-
 The Primal Bosses will drop items required to make special Spitfire items such as the Tier4 Turret.
 
 You will have to defeat the early bosses to obtain tokens needed to summon later bosses.
@@ -10,10 +7,19 @@ Also see [fandom - Mod:Primal Fear/Armor](https://ark.fandom.com/wiki/Mod:Primal
 ## Structures
 
 - **Primal Smithy**
-    - \[craft in: Personal Inventory\]
-    - Crafts Primal summoners.
+  - \[craft in: Personal Inventory\]
+  - Crafts Primal summoners.
 
-## Armor Drops
+## Bosses
+
+- **Origin Creatures** ( Spino / Rex / Raptor / Wyvren / Carno / Bear / Kairuku / Argentavis )
+  - \[Drops: Origin Tribute\]
+- **Colossus Creatures** ( Ice / Fire / Electric / Caustic )
+  - \[Drops: Colossus Medallian\]
+- **Pikkon's Revenge**
+  - \[Drops: Colossus Medallian\]
+
+## Armor and Weapon Drops
 
 - **Origin** (armor: ???-????)
   - \[drops from: Origin Creatures\]
