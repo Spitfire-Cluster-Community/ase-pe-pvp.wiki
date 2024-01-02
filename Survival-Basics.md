@@ -81,21 +81,24 @@ The following provides a guide to some essential and useful items.
 
 ### Weapons
 
-- **Eternal Electric Spear**
+- **Spitfire Electric Spear**
   - \[craft in: Personal Inventory\]
   - Starter weapon which stuns enemies.
-- **Eternal Tranq Spear**
+- **Spitfire Tranq Spear**
   - \[craft in: Personal Inventory\]
   - Starter weapon which adds torpor to enemies.
-- **Eternal Electric Pike**
+- **Spitfire Electric Pike**
   - \[craft in: Spitfire Armory\]
   - Upgradable weapon which stuns enemies.
-- **Eternal Tranq Pike**
+- **Spitfire Tranq Pike**
   - \[craft in: Spitfire Armory\]
   - Upgradable weapon which adds torpor to enemies.
 
 ### Armor
 
+- **Eternal Desert Cloth** (armor: ???-????)
+  - \[craft in: Personal Inventory\]
+  - Unbreakable.
 - **Eternal Ghillie** (armor: 600-8464)
   - \[craft in: Eternal Workbench\]
   - Unbreakable.
