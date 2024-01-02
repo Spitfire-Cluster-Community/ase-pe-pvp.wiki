@@ -1,14 +1,13 @@
-Embark on your adventure by leveling up your character stats: 
+Embark on your adventure by levelling up your character stats: 
 
-- **Level 1-4** - collect some resources
-- **Level 4-16** - craft thatch foundations
-- **Level 16-500** - craft rafts
-
-The maximum level is 560.
-
-> TODO How to get to level 560?
-> Ascension structure from eternal. Gives all ascension items just eat them.
-
+- **Upto level 4** 
+  - Collect some resources.
+- **Upto level 16** 
+  - Craft thatch foundations.
+- **Upto level 500** 
+  - Craft rafts.
+- **Upto level 560** 
+  - Consume items from **Ascender**
 
 > [!NOTE]
 > At level 500 you unlock tek automatically. Other engrams can be unlocked by making an engram pod from automated ark, then using learn all engrams from it's radial menu.
@@ -22,6 +21,14 @@ The maximum level is 560.
 > - Meelee 12850%
 > - Speed 3729%
 
+## Useful Items
+
+- **Ascender**
+  - \[craft in: Eternal Workbench\]
+  - Craft and consume all the items to unlock upto level 560.
+- **Experience Potion** ( Small / Medium / Large / Max)
+  - \[drops from: Beaver Dams, Supply Crates, Bosses\]
+  - Consume to instantly gain XP for a player or creature.
 
 ## Links
 
