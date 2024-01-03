@@ -32,7 +32,6 @@ You can obtain endgame armor by defeating bosses.  See [Primal Boss Farming](htt
 
 - Saddle
   - Provides additional armor for your creature.
-  - You can max out the armor stat using the [Upgrade Station](Upgrading-Items#how-to-upgrade-an-item-to-max-stats).
 - Stone Armor Stones
   - \[drops from: Darkstar Boss\]
   - Provides additional armor for your creature.
