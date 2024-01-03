@@ -21,6 +21,6 @@
   - will instatame any dino in the Eternal mod
   - craft the required items in an **Eternal Converter**
   - also see [youtube - How to make Eternal Meats! | Spitfire Cluster](https://www.youtube.com/watch?v=XLv0o4lQrHo)
-- *Flews Special Cheddar**
+- **Flews Special Cheddar**
   - \[drops from: Spitfire Armory boss\]
   - Tames any creature instantly.
