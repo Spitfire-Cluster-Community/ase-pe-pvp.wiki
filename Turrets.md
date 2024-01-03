@@ -8,7 +8,7 @@ Start with Laser and Tier2, try to get the resources to get Tier4 turrets, these
 Building to defend is tricky. Ice cannons, bolas, t4, t2 are the best combo I've found.
 
 > [!TIP]
-> S+ Autocrafters can make ammo quickly and the `/fill` command can move ammo from your inventory to nearby compatible turrets.
+> **S+ Autocrafters** can make ammo quickly and the `/fill` command can move ammo from your inventory to nearby compatible turrets.
 
 ## Turret Info
 
