@@ -1,11 +1,4 @@
-> [!WARNING]
-> UNDER CONSTRUCTION
-
 You just spent all that time making your base, better get some defences up!
-
-Start with Laser and Tier2, try to get the resources to get Tier4 turrets, these will require [Primal Boss Farming](https://github.com/Spitfire-Cluster-Community/ase-pe-pvp/wiki/Boss-Farming#primal-bosses).
-
-Building to defend is tricky. Ice cannons, bolas, t4, t2 are the best combo I've found.
 
 > [!TIP]
 > **S+ Autocrafters** can make ammo quickly and the `/fill` command can move ammo from your inventory to nearby compatible turrets.
@@ -25,6 +18,9 @@ Building to defend is tricky. Ice cannons, bolas, t4, t2 are the best combo I've
 | T1 Flame Turret | ? | 2000,2000,2000 | AOE | BUG: Does not shoot. |
 | T2 Flame Turret | ? | 2000,2000,2000 | AOE | BUG: Does not shoot. |
 | Tranq Turret | ? | ? | Single | BUG: Does not shoot. |
+
+> [!TIP]
+> A basic strategy is mostly T2 with AP ammo and spread in some Laser, Ice and Bola turrets.
 
 > [!IMPORTANT]
 > Set LRM to target `Players/Tames/Players&Tames Only` or it targets wilds in huge AOE and causes server lag.
