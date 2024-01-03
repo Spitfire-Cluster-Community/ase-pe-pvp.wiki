@@ -1,4 +1,3 @@
-
 ## Player Armor
 
 You can obtain endgame armor by defeating bosses.  See [Primal Boss Farming](https://github.com/Spitfire-Cluster-Community/ase-pe-pvp/wiki/Primal-Boss-Farming) and [Eternal Boss Farming](https://github.com/Spitfire-Cluster-Community/ase-pe-pvp/wiki/Eternal-Boss-Farming) for more information.
@@ -27,3 +26,13 @@ You can obtain endgame armor by defeating bosses.  See [Primal Boss Farming](htt
   - Gauntlets - 0.2x movement speed bonus
   - Leggings - prevents fall damage?
   - Boots - 2x movement speed bonus
+
+
+## Creature Armor
+
+- Saddle
+  - Provides additional armor for your creature.
+  - You can max out the armor stat using the [Upgrade Station](Upgrading-Items#how-to-upgrade-an-item-to-max-stats).
+- Stone Armor Stones
+  - \[drops from: Darkstar Boss\]
+  - Provides additional armor for your creature.
