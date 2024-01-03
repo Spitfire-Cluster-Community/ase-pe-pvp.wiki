@@ -32,12 +32,12 @@ You just spent all that time making your base, better get some defences up!
 
 | Turret | Ammo     | Armor      | Outcome |
 | --- | --- | --- | --- |
-| Tier2  | Normal   | Eternal Tek | Easily survive |
-| Tier2  | Arcane   | Eternal Tek | Trippy effects |
-| Tier2  | Electric | Eternal Tek | Easily survive |
-| Tier2  | Ice      | Eternal Tek | Easily survive |
-| Tier2  | Fire     | Eternal Tek | 1-Hit Death    |
-| Tier2  | AP       | Eternal Tek | 1-Hit Death    |
+| T2 Turret | Normal   | Eternal Tek | Easily survive |
+| T2 Turret | Arcane   | Eternal Tek | Trippy effects |
+| T2 Turret | Electric | Eternal Tek | Easily survive |
+| T2 Turret | Ice      | Eternal Tek | Easily survive |
+| T2 Turret | Fire     | Eternal Tek | 1-Hit Death    |
+| T2 Turret | AP       | Eternal Tek | 1-Hit Death    |
 
 ## Links
 
