@@ -30,14 +30,14 @@ You just spent all that time making your base, better get some defences up!
 
 ## Armor and Ammo Testing
 
-| Turret | Ammo     | Armor      | Outcome |
+| Turret | Ammo     | Outcome |
 | --- | --- | --- | --- |
-| T2 Turret | Normal   | Eternal Tek | Easily survive |
-| T2 Turret | Arcane   | Eternal Tek | Trippy effects |
-| T2 Turret | Electric | Eternal Tek | Easily survive |
-| T2 Turret | Ice      | Eternal Tek | Easily survive |
-| T2 Turret | Fire     | Eternal Tek | 1-Hit Death    |
-| T2 Turret | AP       | Eternal Tek | 1-Hit Death    |
+| T2 Turret | Normal   | Easily survive |
+| T2 Turret | Arcane   | Trippy effects |
+| T2 Turret | Electric | Easily survive |
+| T2 Turret | Ice      | Easily survive |
+| T2 Turret | Fire     | 1-Hit Death    |
+| T2 Turret | AP       | 1-Hit Death    |
 
 ## Links
 
