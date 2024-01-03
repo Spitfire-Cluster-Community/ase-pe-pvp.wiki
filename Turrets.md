@@ -12,16 +12,18 @@ Building to defend is tricky. Ice cannons, bolas, t4, t2 are the best combo I've
 
 ## Turret Info
 
-| Turret | Base Damage | Target | Features |
-| --- | --- | --- | --- |
-| T1 Turret | 1M | Single | - |
-| T2 Turret | 5M | Single | - |
-| T3 Turret | 50M | Single | - |
-| T4 Turret | 150M | Single | All ammo is considered AP. Does not need power. |
-| Laser Turret | 45% of Max Health | Single | Slow fire rate (charges up to fire) |
-| LRM Turret | 75K | AOE | Long Range |
-| Ice Cannon | 1M | AOE | Applies an 80% slow buff on hit. |
-| Bola Turret | <100 | Single | Can bola any creatures and players. |
+| Turret | Base Damage | Range | Target | Features |
+| --- | --- | --- | --- | --- |
+| T1 Turret | 1M | 3000,8000,10000 | Single | - |
+| T2 Turret | 5M | 3000,8000,10000 | Single | - |
+| T3 Turret | 50M | 3000,8000,10000 | Single | - |
+| T4 Turret | 150M | 3000,8000,10000 | Single | All ammo is considered AP. Does not need power. |
+| Laser Turret | 45% of Max Health | 3000,8000,10000 | Single | Slow fire rate (charges up to fire) |
+| LRM Turret | 75K | 10000,150000,200000| AOE | Long Range |
+| Ice Cannon | 1M | 4000,4000,4000 | AOE | Applies an 80% slow buff on hit. |
+| Bola Turret | <100 | 3000,8000,10000 | Single | Can bola any creatures and players. |
+| T1 Flame Turret | ? | 2000,2000,2000 | AOE | - |
+| T2 Flame Turret | ? | 2000,2000,2000 | AOE | - |
 
 > [!IMPORTANT]
 > Set LRM to target `Players/Tames/Players&Tames Only` or it targets wilds in huge AOE and causes server lag.
