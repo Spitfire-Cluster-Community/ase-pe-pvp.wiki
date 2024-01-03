@@ -1,4 +1,4 @@
-## I'm stuck and I can't move
+## I'm stuck or trapped
 
 Use the `/suicide` command to die and respawn.  This cannot be used during PvP Cooldown.
 
