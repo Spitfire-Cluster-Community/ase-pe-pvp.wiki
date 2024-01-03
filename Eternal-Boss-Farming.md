@@ -17,16 +17,13 @@ Also see [fandom mod:Ark Eternal/Loot Item Sets](https://ark.fandom.com/wiki/Mod
 
 ## Armor Drops
 
-- **Eternal** (armor: ???-14000)
+- **Eternal**
   - \[drops from: EndBoss\]
-  - Unbreakable.
   - Do not make into bp or you cannot craft it.
-- **Eternal TEK** (armor: ???-12996)
+- **Eternal TEK**
   - \[drops from: Darkstar Boss\]
-  - Unbreakable.
-- **Eternal TEK (advanced)** (armor: ???-12996)
+- **Eternal TEK (advanced)**
   - \[drops from: Darkstar Boss\] (check, is it only in hard mode?)
-  - Unbreakable.
 
 ## Creature Drops
 
