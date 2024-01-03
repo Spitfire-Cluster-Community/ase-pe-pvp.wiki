@@ -66,48 +66,6 @@ A basic strategy is to use fast creatures like Novas to create meat walls to blo
 
 > TODO: Was there a youtube video about consumables?
 
-## Creature Armor
-
-- Saddle
-  - Provides additional armor for your creature.
-  - You can max out the armor stat using the [Upgrade Station](Upgrading-Items#how-to-upgrade-an-item-to-max-stats).
-- Stone Armor Stones
-  - \[drops from: Darkstar Boss\]
-  - Provides additional armor for your creature.
-
-## Player Armor
-
-- need to test
-  - naked
-  - eternal ghillie
-  - eternal (flak)
-  - eternal tek
-  - origin
-  - demonic
-  - celestial
-  - creator tek
-
-- **Eternal (flak)**, **Eternal Tek** and **Eternal Tek (advanced)**
-  - Helmet - 3x oxygen bonus
-  - Gauntlets - 10x weight and 2x melee bonus
-  - Chestpiece - 2x fortitude bonus
-  - Leggings - 3x crafting skill
-  - Boots - 2x movement and swim speed and 3x stamina bonus
-- **Celestial**
-  - Helmet - unlimited oxygen and radiation protection
-  - Chestpiece - constant healing and prevents catching on fire
-  - Gauntlets - 2x melee damage bonus
-  - Leggings - prevents fall damage
-  - Boots - 4x movement speed bonus
-- **Demonic**
-  - Helmet - unlimited oxygen
-  - Chestpiece - constant healing
-  - Gauntlets - prevents getting burnt
-  - Leggings - radiation protection
-  - Boots - unlimited stamina
-
-
-
 ## Weapons
 
 - **Jamming Cruise Missle**
