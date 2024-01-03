@@ -10,6 +10,7 @@
 - [Survival Basics](Survival-Basics)
 - [PvP Protection](PvP-Protection)
 - [Weapons and Parts](Weapons-and-Parts)
+- [Armor and Gear](Armor-and-Gear)
 - [Upgrading Items](Upgrading-Items)
 - [Resource Crops](Resource-Crops)
 - [Taming Creatures](Taming-Creatures)
