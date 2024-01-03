@@ -31,7 +31,7 @@ You just spent all that time making your base, better get some defences up!
 ## Armor and Ammo Testing
 
 | Turret | Ammo     | Outcome |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | T2 Turret | Normal   | Easily survive |
 | T2 Turret | Arcane   | Trippy effects |
 | T2 Turret | Electric | Easily survive |
