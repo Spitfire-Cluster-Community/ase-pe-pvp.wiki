@@ -28,7 +28,7 @@ You just spent all that time making your base, better get some defences up!
 > [!NOTE]
 > Spitfire turrets account for armor from a saddle or stone, but resistance from the creature does not count. A creature with 90% resistance and a Dodo with 0% will get hit the same.
 
-## Armor and Ammo Testing
+## Ammo Testing
 
 | Turret | Ammo     | Outcome |
 | --- | --- | --- |
