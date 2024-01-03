@@ -11,6 +11,6 @@
 
 - **Spitfire Essence** ( Tier 0-4 )
   - \[drops from: Spitfire Crop boss\]
-- **Spitfire Vacuum** ( Compartment BP | Sloped Compartment BP | Door BP | Stuff to make it )
+- **Spitfire Vacuum** ( Compartment BP | Compartment Slope BP | Door BP | Vacuum Sealant )
   - \[drops from: Spitfire Armory boss\]
 
