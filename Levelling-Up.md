@@ -14,10 +14,10 @@ Embark on your adventure by levelling up your character stats:
 > Levelling past level 40 will remove your New Player protection. See [PvP Protection](PvP-Protection).
 
 > [!CAUTION]
-> Do not put more than 254 points into a stat or it will reset. The maximum values are:
+> Do not put more than 254 points into a stat or it will reset. The maximum values without armor or buffs are:
 > - Health 63600%
 > - Meelee 12850%
-> - Speed 1243% (armor like celestial/demonic may make this show as double - 3729%)
+> - Speed 1243%
 > - Oxygen 76300
 
 ## Useful Items
