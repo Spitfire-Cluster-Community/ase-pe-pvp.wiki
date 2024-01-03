@@ -1,4 +1,4 @@
-Breeding with the Eternal mod will remove a lot of the time consuming tasks compared to vanilla or even S+ mods. 
+Upgrading creatures on SpitfireCluster will remove a lot of the time consuming tasks compared to vanilla or even S+ modded servers. 
 
 ## Upgrading Creature Stats
 
