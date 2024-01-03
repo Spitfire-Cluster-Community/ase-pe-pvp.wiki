@@ -19,13 +19,13 @@ Also see [fandom - Mod:Primal Fear/Armor](https://ark.fandom.com/wiki/Mod:Primal
 
 ## Armor and Weapon Drops
 
-- **Origin** (armor: ???-????)
+- **Origin**
   - \[drops from: Origin Creatures\]
-- **Demonic** (armor: ???-14106)
+- **Demonic**
   - \[drops from: Demonic Reaper Empress\]
-- **Celestial** (armor: ???-14106)
+- **Celestial**
   - \[drops from: Celestial Indominus Emperor\]
-- **Creator TEK** (armor: ???-10930)
+- **Creator TEK**
   - \[drops from: Pikkon the Creator\]
 - **Club Torch of Destruction**
   - \[drops from: Pikkon's Revenge\]
