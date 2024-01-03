@@ -87,6 +87,27 @@ A basic strategy is to use fast creatures like Novas to create meat walls to blo
   - celestial
   - creator tek
 
+- **Eternal (flak)**, **Eternal Tek** and **Eternal Tek (advanced)**
+  - Helmet - 3x oxygen bonus
+  - Gauntlets - 10x weight and 2x melee bonus
+  - Chestpiece - 2x fortitude bonus
+  - Leggings - 3x crafting skill
+  - Boots - 2x movement and swim speed and 3x stamina bonus
+- **Celestial**
+  - Helmet - unlimited oxygen and radiation protection
+  - Chestpiece - constant healing and prevents catching on fire
+  - Gauntlets - 2x melee damage bonus
+  - Leggings - prevents fall damage
+  - Boots - 4x movement speed bonus
+- **Demonic**
+  - Helmet - unlimited oxygen
+  - Chestpiece - constant healing
+  - Gauntlets - prevents getting burnt
+  - Leggings - radiation protection
+  - Boots - unlimited stamina
+
+
+
 ## Weapons
 
 - **Jamming Cruise Missle**
