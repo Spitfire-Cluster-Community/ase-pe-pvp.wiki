@@ -15,7 +15,7 @@
 - [Resource Crops](Resource-Crops)
 - [Taming Creatures](Taming-Creatures)
 - [Evolving Darkstar Creatures](Evolving-Darkstar-Creatures)
-- [Breeding Creatures](Breeding-Creatures)
+- [Upgrading Creatures](Upgrading-Creatures)
 - [Primal Boss Farming](Primal-Boss-Farming)
 - [Eternal Boss Farming](Eternal-Boss-Farming)
 - [Turrets](Turrets)
