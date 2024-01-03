@@ -24,6 +24,7 @@ Building to defend is tricky. Ice cannons, bolas, t4, t2 are the best combo I've
 | Bola Turret | <100 | 3000,8000,10000 | Single | Can bola any creatures and players. |
 | T1 Flame Turret | ? | 2000,2000,2000 | AOE | - |
 | T2 Flame Turret | ? | 2000,2000,2000 | AOE | - |
+| Tranq Turret | ? | ? | Single | - |
 
 > [!IMPORTANT]
 > Set LRM to target `Players/Tames/Players&Tames Only` or it targets wilds in huge AOE and causes server lag.
