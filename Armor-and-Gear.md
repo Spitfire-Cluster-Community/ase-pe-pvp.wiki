@@ -36,8 +36,13 @@ You can obtain endgame armor by defeating bosses.  See [Primal Boss Farming](htt
 
 ## Creature Armor
 
-- Saddle
+- **Saddle**
   - Provides additional armor for your creature.
-- Stone Armor Stones
+- **Stone Armor Stones**
   - \[drops from: Darkstar Boss\]
   - Provides additional armor for your creature.
+
+## Creature Gear
+
+- **Eternal Resurrection Stone**
+  - Creature death recovery.
