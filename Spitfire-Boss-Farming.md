@@ -13,4 +13,5 @@
   - \[drops from: Spitfire Crop boss\]
 - **Spitfire Vacuum** ( Compartment BP | Compartment Slope BP | Door BP | Vacuum Sealant )
   - \[drops from: Spitfire Armory boss\]
-
+- **Ammo Immunity Potion** ( AP | Arcane | Electric | Explosive | Fire | Ice | Tranq )
+  - \[drops from: Spitfire Armory boss\]
