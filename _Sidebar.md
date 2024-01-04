@@ -1,7 +1,7 @@
 ## Information
 - [Home](./)
 - [Join and Favourite](Join-and-Favourite)
-- [Changing Servers](Changing-Servers)
+- [Transfer Between Servers](Transfer-Between-Servers)
 - [Modpack Information](Modpack-Information)
 - [Help Menu](Help-Menu)
 - [Shop Menu](Shop-Menu)
