@@ -28,16 +28,16 @@ You just spent all that time making your base, better get some defences up!
 > [!NOTE]
 > Spitfire turrets account for armor from a saddle or stone, but resistance from the creature does not count. A creature with 90% resistance and a Dodo with 0% will get hit the same.
 
-## Ammo Testing
+## Ammo Types
 
-| Turret | Ammo     | Outcome |
-| --- | --- | --- |
-| T2 Turret | Normal   | Easily survive |
-| T2 Turret | Arcane   | Trippy effects |
-| T2 Turret | Electric | Easily survive |
-| T2 Turret | Ice      | Easily survive |
-| T2 Turret | Fire     | 1-Hit Death    |
-| T2 Turret | AP       | 1-Hit Death    |
+| Ammo | Features |
+| --- | --- |
+| Normal   | Normal ARB |
+| AP       | Ignores all Saddle/Player armor (can be resisted with potions)    |
+| Ice      | Slows on hit (can be resisted with potions)  |
+| Fire     | Burns on hit (can be resisted with potions) |
+| Electric | Stuns on hit  (can be resisted with potions) |
+| Arcane   | Drug Effect on hit (can be resisted with potions) |
 
 ## Links
 
