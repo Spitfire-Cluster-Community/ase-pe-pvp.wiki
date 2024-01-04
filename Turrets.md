@@ -1,8 +1,5 @@
 You just spent all that time making your base, better get some defences up!
 
-> [!TIP]
-> **S+ Autocrafters** can make ammo quickly and the `/fill` command can move ammo from your inventory to nearby compatible turrets.
-
 ## Turret Info
 
 | Turret | Base Damage | Range | Target | Features |
@@ -38,6 +35,9 @@ You just spent all that time making your base, better get some defences up!
 | Fire     | Burns on hit (can be resisted with potions) |
 | Electric | Stuns on hit  (can be resisted with potions) |
 | Arcane   | Drug Effect on hit (can be resisted with potions) |
+
+> [!TIP]
+> **S+ Autocrafters** can make ammo quickly and the `/fill` command can move ammo from your inventory to nearby compatible turrets.
 
 ## Links
 
