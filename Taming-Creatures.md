@@ -1,5 +1,4 @@
-> [!WARNING]
-> UNDER CONSTRUCTION
+You will find creature knockout and taming to be fast and easy on Spitfire Cluster once you have the right items.
 
 ## Useful Weapons
 
