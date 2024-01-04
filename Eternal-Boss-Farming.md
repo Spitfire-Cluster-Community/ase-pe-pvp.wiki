@@ -1,6 +1,3 @@
-> [!WARNING]
-> UNDER CONSTRUCTION
-
 Also see [fandom mod:Ark Eternal/Loot Item Sets](https://ark.fandom.com/wiki/Mod:Ark_Eternal/Loot_Item_Sets).
 
 ## Structures
