@@ -4,6 +4,7 @@ Spitfire Cluster offers a fantastic range of protection options for new and offl
 
 - Protection for the first 24 hours or level 40.
 - Protection can also be provided if you are wiped. Create a ticket in discord with a screenshot of the tribe log to request protection after a wipe.
+ - You can remove protection with `/removeprotection confirm`.
 
 ## Raid Protection
 
