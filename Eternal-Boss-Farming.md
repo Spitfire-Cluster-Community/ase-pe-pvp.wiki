@@ -1,3 +1,5 @@
+At Spitfire Cluster you will obtain useful structures, items, armor, weapons and tools from Eternal boss drops.
+
 Also see [fandom mod:Ark Eternal/Loot Item Sets](https://ark.fandom.com/wiki/Mod:Ark_Eternal/Loot_Item_Sets).
 
 ## Structures
