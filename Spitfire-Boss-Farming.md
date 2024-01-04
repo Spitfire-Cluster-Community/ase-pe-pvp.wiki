@@ -1,3 +1,5 @@
+You can obtain valuable endgame items from the custom Spitfire bosses.
+
 ## Structures
 
 - **Spitfire Crop Bench**
