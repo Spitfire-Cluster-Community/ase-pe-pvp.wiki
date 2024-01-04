@@ -32,13 +32,13 @@ A basic strategy is to use fast creatures like Novas to create meat walls to blo
   - \[craft in: Eternal Workbench\]
 - **H.O.T. Potion**
   - \[craft in: Eternal Workbench\]
-- Alpha Health Potion
+- **Alpha Health Potion**
   - \[craft in: Primal Workbench\]
-- Apex Health Potion
+- **Apex Health Potion**
   - \[craft in: Primal Workbench\]
-- Fabled Health Potion
+- **Fabled Health Potion**
   - \[craft in: Primal Workbench\]
-- Primal Health Potion
+- **Primal Health Potion**
   - \[drops from: Supply Crates, Beaver Dams, Bosses\]
 
 ## Other Potions
@@ -47,7 +47,7 @@ A basic strategy is to use fast creatures like Novas to create meat walls to blo
   - \[craft in: Eternal Workbench\]
   - Makes you or your tame smaller.
   - Effects bite range.
-- ~~**2x Larger Potion**~~ - removed?
+- ~~**2x Bigger Potion**~~ - removed
   - \[craft in: Eternal Workbench\]
   - Makes you or your tame larger.
   - Effects bite range.
