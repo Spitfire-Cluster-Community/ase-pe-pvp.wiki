@@ -1,8 +1,8 @@
 ## Information
 - [Home](./)
-- [Join and Favorite](Join-and-Favourite)
+- [Join and Favourite](Join-and-Favourite)
 - [Changing Servers](Changing-Servers)
-- [Modpack](Modpack)
+- [Modpack Information](Modpack-Information)
 - [Help Menu](Help-Menu)
 - [Shop Menu](Shop-Menu)
 - [Common Issues](Common-Issues)
