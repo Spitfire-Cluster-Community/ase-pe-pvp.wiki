@@ -49,6 +49,17 @@ The following weapons can be crafted at the **Spitfire Armory**.
 
 - **C4**
 
+## Essential Weapons
+
+Recommend weapons for new players to bring up to max tier:
+
+- Rocket Launcher
+- Tekbow
+- Tek Rifle
+- Net Gun
+
+In addition the AR and shotgun style weapons are good for spray and pray with electric ammo to stun your enemies.
+
 ## Where do I get weapon parts and attachments?
 
 Weapons parts and attachments can be found in Beaver Dams as well as Supply Drops and Loot Crates (in caves/ocean).
