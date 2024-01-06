@@ -1,3 +1,19 @@
+## Map Information
+
+SpitfireCluster offers a unique experience with custom map locations.
+
+Ragnarok Spitfire Extension is static and the top 4 maps from below will be picked for rotation:
+- Island Spitfire Extension
+- Scorched Earth
+- Aberration Spitfire Extension
+- Extinction Spitfire Extension
+- Genesis Spitfire Extension
+- Crystal Isles Spitfire Extension
+- Valguero Spitfire Extension
+- Centre Spitfire Extension
+- Lost Island Spitfire Extension
+- Fjordur Spitfire Extension
+
 ## Direct Connect Links
 
 Paste the following into your address bar or create a bookmark:
