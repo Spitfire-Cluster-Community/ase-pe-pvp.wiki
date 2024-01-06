@@ -53,9 +53,10 @@ The following weapons can be crafted at the **Spitfire Armory**.
 
 Recommend weapons for new players to bring up to max tier:
 
-- Rocket Launcher
-- Tekbow
+- Electric Pike
 - Tek Rifle
+- Tekbow
+- Rocket Launcher
 - Net Gun
 
 In addition the AR and shotgun style weapons are good for spray and pray with electric ammo to stun your enemies.
