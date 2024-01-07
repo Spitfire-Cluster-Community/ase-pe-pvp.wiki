@@ -31,8 +31,9 @@ Also see [fandom - Mod:Primal Fear/Armor](https://ark.fandom.com/wiki/Mod:Primal
   - \[drops from: Pikkon's Revenge\]
 
 > [!TIP]
-> Use **Upgrade Station** to salvage armor into **Broken Pieces**. Use **Tek Crop Plot** to duplicate the pieces.
-> Use **Tek Crop Plot** to duplicate the club and then use **Upgrade Station** to salvage it into **Unknown Substance**.
+> - Use **Upgrade Station** to salvage armor into **Broken Pieces**. Use **Tek Crop Plot** to duplicate the pieces.
+> - ~~Use **Tek Crop Plot** to duplicate the club and then use **Upgrade Station** to salvage it into **Unknown Substance**.~~
+> - Use **Upgrade Station** to salvage the club into **Unknown Substance**. Use **Blueprint Station** to make the club and substance into a BP.
 
 ## Links
 
