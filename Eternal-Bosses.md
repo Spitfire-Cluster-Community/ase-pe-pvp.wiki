@@ -27,7 +27,8 @@ Also see [fandom mod:Ark Eternal/Loot Item Sets](https://ark.fandom.com/wiki/Mod
 ## Creature Drops
 
 - Terra Nova kill the terra nova boss from the summoner, a tamable one has a chance to drop.
-- Bacon Overload - evolve see comments https://youtu.be/FAPluOMig7I?si=ySIq1yRXMPGgXl6A
+- Bacon Overlord Griffin - todo...
+- Bacon Overlord - evolve see comments https://youtu.be/FAPluOMig7I?si=ySIq1yRXMPGgXl6A
 - Bacon Armageddon - from Bacon Nemesis, tame with Bacon Arrow - todo - not sure how to get this...
 - Jinx - drops from harbringer (whatever drops the beetles) ? Can be upgraded, can fly, can swim, protects the rider, can level speed, can shoot while riding
 - Silver Night Griffin - where to get this?
